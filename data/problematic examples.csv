@@ -1,0 +1,24 @@
+# Problematic examples
+
+ACTION,INDIVIDUATION,VERB,PREPOSITION1,PREFIX,PREPOSITION2,EXAMPLE1,EXAMPLE2
+Join,Symmetric,bringen,zu,zusammen-,mit,Ich bringe Anna zu Ben.,Ich bringe Ben mit Anna zusammen.
+Join,Part->Whole,drücken,gegen,ø,mit,???Sie drückt den Daumen gegen den Klingelknopf.,Sie drückt den Klingelknopf mit dem Daumen.
+Join,Symmetric,fügen,mit,zusammen-,mit,Ich füge das erste Puzzleteil mit dem zweiten Puzzleteil zusammen.,Ich füge das zweite Puzzleteil mit dem ersten Puzzleteil zusammen.
+Join,Symmetric,führen,mit,zusammen-,mit,Ich führe die erste Liste mit der zweiten Liste zusammen.,Ich führe die zweite Liste mit der ersten Liste zusammen.
+Join,Whole->Part,graben,ø,ein-,in,Ich grabe ein Loch.,???Ich grabe den Baum (in das Loch) ein.
+Split,Part->Whole,graben,aus,auf-,ø,???Ich grabe Sand aus den Boden.,Ich grabe den Boden auf.
+Split,Whole->Part,graben,in,ab-,aus,???Ich grabe im See.,Ich grabe den Schlamm aus dem See ab.
+Join,Whole->Part,hacken,ø,ø,in,???Er hackt das Eis.,Er hackt ein Loch in das Eis.
+Split,Whole->Part,hacken,ø,ab-,von,???Ich hacke den Baum.,Ich hacke einen Ast (vom Baum) ab.
+Split,Zero,hacken,ø,ø,aus,???Ich hacke das Gestein.,Ich hacke die Kohle aus dem Gestein.
+Join,Part->Whole,hüllen,um,ver-,mit,???Sie hüllt ein Tuch um die Statue.,Sie verhüllt die Statue (mit einem Tuch).
+Join,Part->Whole,hüllen,um,um-,mit,???Ich hülle ein Tuch um die Vase.,Ich umhülle die Vase (mit einem Tuch).
+Split,Zero,jäten,ø,ø,aus,Ich jäte das Beet.,???Ich jäte das Unkraut aus dem Beet.
+Split,Zero,jäten,ø,ø,ø,Ich jäte Unkraut.,Ich jäte das Beet.
+Join,Part->Whole,schlagen,auf,ø,mit,???Der Schmied schlägt den Hammer auf das glühende Eisen.,Der Schmied schlägt das glühende Eisen mit dem Hammer
+Join,Whole->Part,schlagen,ø,ein-,in,???Ich schlage die Wand.,Ich schlage einen Nagel in die Wand ein
+Split,Transformed,schlagen,aus,zer-,zu,???Ich schlage Splitter aus dem Stein.,Ich zerschlage den Stein zu Splittern.
+Split,Part->Whole,schlagen,auf,zer-,mit,Der Schmied schlägt den Hammer auf den Amboss.,Der Schmied zerschlägt den Amboss mit dem Hammer.
+Join,Part->Whole,schlagen,gegen,ø,mit,Er schlägt den Schlegel gegen den Gong.,Er schlägt den Gong mit einem Schlegel.
+Split,Whole->Part,rasieren,ø,ab-,ø,Ich rasiere mir den Kopf.,Ich rasiere mir die Haare ab.
+Split,Whole->Part,mähen,ø,ab-,ø,Ich mähe die Wiese.,Ich mähe das Gras ab.

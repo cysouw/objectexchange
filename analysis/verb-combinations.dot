@@ -1,0 +1,42 @@
+graph VerbCombinations {
+  graph [rankdir=LR, outputorder=edgesfirst, splines=true, overlap=false, nodesep=0.45, ranksep=0.9];
+  node [shape=box, style="rounded,filled", fillcolor="#edf3fc", fontname="Helvetica"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  j_trans [label="Join / Transformed / NA"];
+  s_trans [label="Split / Transformed / NA"];
+
+  jc_int [label="Join / Composite(part-whole) / Interior"];
+  jc_surf [label="Join / Composite(part-whole) / Surface"];
+  ji_int [label="Join / Intertwined(whole-part) / Interior"];
+  ji_surf [label="Join / Intertwined(whole-part) / Surface"];
+
+  sc_int [label="Split / Composite(part-whole) / Interior"];
+  sc_surf [label="Split / Composite(part-whole) / Surface"];
+  si_int [label="Split / Intertwined(whole-part) / Interior"];
+  si_surf [label="Split / Intertwined(whole-part) / Surface"];
+
+  jc_int -- jc_surf [label="bauen, gießen, kleben, laden, packen, schmieren, schreiben, schütten, stellen, streichen, streuen, werfen"];
+  jc_int -- ji_int [label="bauen, füllen, mischen, reiben, rühren, schreiben, weben"];
+  jc_int -- sc_int [label="laden, packen, pumpen, pusten, räumen, schaufeln, schöpfen, schütten, zapfen"];
+
+  jc_surf -- j_trans [label="binden, flechten, gießen, knoten, knüpfen, legen"];
+  jc_surf -- sc_surf [label="laden, tupfen, wickeln, ziehen"];
+  jc_surf -- ji_surf [label="binden, kleben, leimen, löten, schweißen, sticken"];
+
+  ji_int -- j_trans [label="flechten, kneten, nähen, weben"];
+  ji_int -- ji_surf [label="füttern, montieren, nähen, sticken"];
+  ji_int -- si_int [label="bohren, bügeln, fräsen, graben, reiben, stanzen"];
+
+  ji_surf -- j_trans [label="binden, nähen"];
+
+  si_int -- si_surf [label="bürsten, fräsen, reiben, reißen, saugen, schaben, schleifen, schneiden, schütteln, spülen, sägen, waschen, zupfen"];
+  sc_int -- sc_surf [label="bürsten, fegen, fressen, klopfen, knabbern, kratzen, laden, lecken, pusten, rauben, räumen, schaben, schaufeln, spülen, stehlen, wischen"];
+  sc_int -- si_int [label="bürsten, klopfen, pressen, quetschen, saugen, schaben, spülen"];
+  
+  si_surf -- sc_surf [label="bürsten, fegen, schaben, schneiden, schrubben, spülen, waschen, wischen"];
+  si_surf -- s_trans [label="brechen, fräsen, hobeln, reißen, schneiden, sägen"];
+  si_int -- s_trans [label="fräsen, pressen, quetschen, reißen, schneiden, stanzen, sägen"];
+
+
+}
