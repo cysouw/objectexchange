@@ -1,0 +1,9 @@
+# pandoc metadata
+title: Object echange in German
+author: Michael Cysouw
+
+# location of the bibliography file
+bibliography: /Users/cysouw/Documents/Bibdesk/michaellibrary.bib
+
+# language for hyphenation
+lang: en-US

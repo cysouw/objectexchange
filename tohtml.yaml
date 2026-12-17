@@ -1,0 +1,31 @@
+# pandoc defaults for HTML conversion
+
+from: markdown
+to: html
+
+input-files:
+- text/objectexchange.md
+
+output-file: docs/objectexchange.html
+
+metadata-files:
+- METADATA.yaml
+- pandoc/settings/pandoc_settings.yaml
+- pandoc/settings/html_settings.yaml
+
+filters:
+- filters/pandoc-ling.lua
+- filters/setdate.lua
+- filters/inline-footnotes.lua
+- filters/strikeout-to-smallcaps.lua
+- filters/toc-css.lua
+- pandoc-crossref
+- filters/crossref-adapt.lua
+- citeproc
+
+number-sections: true
+table-of-contents: true
+standalone: true
+self-contained: true
+default-image-extension: svg
+wrap: preserve

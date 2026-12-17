@@ -1,0 +1,26 @@
+# pandoc defaults for PDF conversion
+
+from: markdown
+to: pdf
+pdf-engine: xelatex
+
+input-files:
+- text/objectexchange.md
+
+output-file: docs/objectexchange.pdf
+
+metadata-files:
+- METADATA.yaml
+- pandoc/settings/pandoc_settings.yaml
+
+filters:
+- filters/pandoc-ling.lua
+- filters/setdate.lua
+- filters/strikeout-to-smallcaps.lua
+- pandoc-crossref
+- citeproc
+
+number-sections: true
+table-of-contents: true
+standalone: true
+default-image-extension: pdf
