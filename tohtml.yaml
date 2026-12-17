@@ -10,8 +10,8 @@ output-file: docs/objectexchange.html
 
 metadata-files:
 - METADATA.yaml
-- pandoc/settings/pandoc_settings.yaml
-- pandoc/settings/html_settings.yaml
+- settings/pandoc_settings.yaml
+- settings/html_settings.yaml
 
 filters:
 - filters/pandoc-ling.lua

@@ -1,5 +1,4 @@
-Title: Object Exchange
-Author: Michael Cysouw
+## Abstract {.unnumbered}
 
 more than 500 different alternations (different in which verb ist used, which preverbs and which prepositions), involving more than 200 different German verbs.
 
@@ -11,8 +10,7 @@ Generalisations: the relation between the objects is the main organising princip
 - two inanimate object (only a few examples with animate objects, which seem to be corner cases: verkuppeln, bekanntmachen, verheiraten, versöhnen)
 - relations between the objects: part/whole, transformation (parts become whole/whole becomes parts) and symmetric interchangeability of the objects
 
-
-# Defining the phenomenon
+# Defining object exchange
 
 # Data
 
@@ -32,101 +30,15 @@ not included: alternations with dative case
 
 # Classification of forms
 
-Alternations with an overt prefix, grouped by the PREP1 and PREP2 columns and then by prefix. Commented-out rows are excluded.
+![Major categories of object exchange in German as defined by the ordered occurrence of prepositions. The alternation *aus→zu* is subdivided according to the preverb use (*ver-* vs. *zer-*), reflecting the general semantic tendencies discussed later. The category towards the top left contains five different prepositional alternations all ending with *mit*. Although these could be treated separated, grouping them more clearly illustrates the general structure of object exchange. Lines connect categories that share verbs, as summarised in [@fig:connectingverbs]. The placement of the categories anticipates their approximate semantic characterisation, as summarised in [@fig:semantics].](figures/prepositions){#fig:prepositions}
 
-- ***in/mit***:
-  - **ab-**: *füllen*
-  - **auf-**: *füllen*
-  - **er-**: *stechen*
-  - **aus-**: *gießen*, *kleben*, *stopfen*, *streichen*
-  - **be-**: *füllen*, *pflanzen*
-  - **durch-**: *mischen*, *weben*
-  - **ein-**: *reiben*, *streuen*
-  - **über-**: *füllen*, *laden*
-  - **ver-**: *bauen*, *füllen*, *mauern*, *rauchen*, *rühren*, *schmieren*, *schütten*, *stellen*, *stopfen*
-  - **zu-**: *füllen*, *mauern*, *schaufeln*, *schmieren*, *schütten*, *spachteln*, *stopfen*
-  - **voll-**: *füllen*, *gießen*, *packen*, *pflanzen*, *pumpen*, *pusten*, *räumen*, *schaufeln*, *schenken*, *schreiben*, *schöpfen*, *schütten*, *stecken*, *stellen*, *stopfen*, *tanken*, *werfen*, *zapfen*
+![tmp](figures/connectingverbs){#fig:connectingverbs}
 
-- ***an/mit***:
-  - **an-**: *malen*
-  - **be-**: *ballern*, *hängen*, *liefern*
-  - **voll-**: *hängen*, *kritzeln*, *spritzen*
-  - **über-**: *schwemmen*
-  - **ver-**: *binden*, *flechten*, *knoten*, *knüpfen*, *kuppeln*, *leimen*, *löten*, *nieten*, *schrauben*, *schweißen*
-- ***auf/mit***:
-  - **ab-**: *kleben*
-  - **auf-**: *gießen*
-  - **aus-**: *legen*
-  - **durch-**: *setzen*
-  - **ver-**: *kleben*
-  - **ein-**: *pinseln*, *schmieren*, *stäuben*, *werfen*
-  - **zu-**: *bauen*, *drücken*, *kleben*, *kleistern*, *pappen*, *schrauben*
-  - **voll-**: *bauen*, *drucken*, *häufen*, *kleben*, *kleckern*, *laden*, *legen*, *malen*, *pinseln*, *schmieren*, *sprühen*, *streuen*, *säen*, *tippen*, *zeichnen*
-  - **be-**: *ballern*, *bauen*, *drucken*, *gießen*, *kleben*, *kleckern*, *kritzeln*, *laden*, *legen*, *malen*, *packen*, *pinseln*, *schmeißen*, *schmieren*, *schreiben*, *schütten*, *spannen*, *sprenkeln*, *spritzen*, *sprühen*, *sticken*, *streichen*, *streuen*, *stäuben*, *säen*, *träufeln*, *tupfen*, *werfen*
-  - **über-**: *bauen*, *drucken*, *gießen*, *kleben*, *pinseln*, *schreiben*, *schütten*, *sprenkeln*, *sprühen*, *stempeln*, *streichen*, *streuen*
-- ***über/mit***:
-  - **über-**: *kleistern*, *malen*, *spannen*, *ziehen*
-- ***vor/mit***:
-  - **ab-**: *hängen*
-  - **ver-**: *hängen*, *nageln*
-  - **zu-**: *hängen*, *nageln*, *parken*, *schweißen*, *stellen*
-- ***um/mit***:
-  - **be-**: *wickeln*
-  - **ein-**: *wickeln*
-  - **um-**: *binden*, *flechten*, *stellen*, *wickeln*
-  - **ver-**: *binden*
-  - **zu-**: *binden*
+![tmp](figures/illustrativeverbs){#fig:illustrativeverbs}
 
-- ***ø/in***:
-  - **be-**: *graben*
-  - **fest-**: *bügeln*, *schreiben*
-  - **ein-**: *bohren*, *bügeln*, *fräsen*, *gravieren*, *kneten*, *montieren*, *nähen*, *reiben*, *rühren*, *schließen*, *stanzen*, *sticken*
-- ***mit/in***:
-  - **be-**: *schreiben*
-  - **ein-**: *backen*, *bauen*, *flechten*, *füllen*, *massieren*, *mischen*, *prägen*, *weben*
-  - **ver-**: *backen*, *bauen*, *heizen*, *weben*
+![tmp](figures/preverbs){#fig:preverbs}
 
-- ***ø/an***:
-  - **fest-**: *binden*, *heften*, *kitten*, *kleben*, *leimen*, *löten*, *nähen*, *schweißen*
-- ***mit/an***:
-  - **ver-**: *füttern*, *impfen*
-
-- ***aus/ø***:
-  - **aus-**: *baggern*, *bürsten*, *fegen*, *kippen*, *klopfen*, *kratzen*, *laden*, *lecken*, *löffeln*, *nehmen*, *packen*, *pressen*, *pumpen*, *pusten*, *quetschen*, *rauben*, *räumen*, *saugen*, *schaben*, *schaufeln*, *schöpfen*, *schütten*, *spülen*, *trinken*, *wringen*, *wischen*
-  - **ent-**: *laden*, *leeren*, *packen*
-  - **leer-**: *bestellen*, *fischen*, *fressen*, *kaufen*, *knabbern*, *kratzen*, *löffeln*, *nuckeln*, *pumpen*, *rauben*, *räumen*, *saufen*, *saugen*, *schaufeln*, *schlürfen*, *schöpfen*, *schütten*, *stehlen*, *trinken*, *zapfen*
-
-- ***von/ø***:
-  - **be-**: *erben*, *rauben*, *schneiden*, *stehlen*
-  - **ab-**: *bürsten*, *ernten*, *fegen*, *fressen*, *knabbern*, *kratzen*, *laden*, *lecken*, *melken*, *nagen*, *räumen*, *schaben*, *schmirgeln*, *schrubben*, *spülen*, *stauben*, *tragen*, *tupfen*, *waschen*, *weiden*, *wischen*, *ziehen*
-  - **aus-**: *melken*, *wickeln*
-  - **frei-**: *arbeiten*, *blasen*, *fegen*, *harken*, *kehren*, *klopfen*, *kratzen*, *pusten*, *räumen*, *schaufeln*, *schieben*, *schneiden*, *spülen*, *wischen*
-  - **leer-**: *essen*, *fegen*, *pflücken*
-
-- ***ø/aus***:
-  - **aus-**: *bügeln*, *bürsten*, *filtern*, *fräsen*, *graben*, *klopfen*, *kämmen*, *pressen*, *quetschen*, *reißen*, *schaben*, *schneiden*, *schütteln*, *sieben*, *sortieren*, *spülen*, *stanzen*, *sägen*, *waschen*
-  - **heraus-**: *bohren*, *filtern*, *fräsen*, *klopfen*, *kämmen*, *schneiden*, *schütteln*
-  - **weg-**: *polieren*, *schleifen*, *schneiden*
-
-- ***ø/von***:
-  - **ab-**: *brechen*, *feilen*, *fräsen*, *hobeln*, *mähen*, *pellen*, *raspeln*, *reiben*, *schaben*, *schleifen*, *schneiden*, *spülen*, *sägen*, *waschen*, *wischen*, *zupfen*
-  - **herunter-**: *fegen*, *hobeln*, *schaben*, *schütteln*
-  - **weg-**: *bürsten*, *fegen*, *feilen*, *fräsen*, *hobeln*, *putzen*, *reißen*, *saugen*, *schaben*, *schrubben*, *sägen*, *waschen*, *wischen*
-
-- ***aus/zu***:
-  - **ver-**: *binden*, *formen*, *kneten*, *knüpfen*, *kochen*, *legen*, *mahlen*, *spinnen*, *stricken*
-  - **zer-**: *hacken*, *mahlen*, *quetschen*, *reißen*, *schneiden*, *sägen*
-
-- ***mit/mit***:
-  - **ver-**: *mengen*, *mischen*
-
-- ***gegen/mit***:
-  - **ver-**: *tauschen*, *wechseln*
-- ***gegen/gegen***:
-  - **aus-**: *tauschen*, *wechseln*
-
-- ***von/von***:
-  - **ab-**: *lösen*, *trennen*
+# Semantic characterisation
 
 Three major parameters of variation
 
@@ -143,25 +55,114 @@ Dimension of "Individuation of the objects"
 - Intertwined Objects
 - Transformed Objects
 
-## Verbs with zero prefix (ø)
+![tmp](figures/semantics){#fig:semantics}
 
-Grouped by the prepositions in the PREP1 and PREP2 columns of `examples.csv`, in that order. Only non-commented rows are included.
+# Appendix {.unnumbered}
+
+This appendix lists all German verbs attested with object exchange. They are organised by their linguistic marking, which serves as the primary basis for classification in this paper. Any semantic characterisation given in the paper is a secondary interpretation of these groups, not a defining property. The complete dataset, including example constructions, is available as a CSV file at <http://cysouw.github.io/objectexchange/examples.csv>. A web interface for convenient perusal of the data is also available at <http://cysouw.github.io/objectexchange/data.html>.
+
+## Alternation with a preverb {.unnumbered}
+
+In German, most examples of object exchange are marked by the addition of a preverb, known in the German grammatical tradition as either a separable *Verbpartikel* or a fixed *Verbpräfix*. Following Booij & Van Kemenade [-@booij2003b], these two morphologically distinct groups are referred to here as ~~preverbs~~. The presence of a preverb establishes a clear markedness direction: the bare verb is the unmarked counterpart, and the verb with a preverb is the marked counterpart. Each example of object exchange can thus be characterised by three formal features: (i) the preverb used, (ii) the preposition used with the unmarked alternant, and (iii) the preposition used with the marked alternant. The combination of prepositions in the two alternants appears most amenable to semantic characterisation and is therefore used as the primary basis for grouping in this list.
+
+- ***in→mit***:
+  - **ab-**: *füllen*
+  - **auf-**: *füllen*
+  - **er-**: *stechen*
+  - **aus-**: *gießen*, *kleben*, *stopfen*, *streichen*
+  - **be-**: *füllen*, *pflanzen*
+  - **durch-**: *mischen*, *weben*
+  - **ein-**: *reiben*, *streuen*
+  - **über-**: *füllen*, *laden*
+  - **ver-**: *bauen*, *füllen*, *mauern*, *rauchen*, *rühren*, *schmieren*, *schütten*, *stellen*, *stopfen*
+  - **zu-**: *füllen*, *mauern*, *schaufeln*, *schmieren*, *schütten*, *spachteln*, *stopfen*
+  - **voll-**: *füllen*, *gießen*, *packen*, *pflanzen*, *pumpen*, *pusten*, *räumen*, *schaufeln*, *schenken*, *schreiben*, *schöpfen*, *schütten*, *stecken*, *stellen*, *stopfen*, *tanken*, *werfen*, *zapfen*
+- ***an→mit***:
+  - **an-**: *malen*
+  - **be-**: *ballern*, *hängen*, *liefern*
+  - **voll-**: *hängen*, *kritzeln*, *spritzen*
+  - **über-**: *schwemmen*
+  - **ver-**: *binden*, *flechten*, *knoten*, *knüpfen*, *kuppeln*, *leimen*, *löten*, *nieten*, *schrauben*, *schweißen*
+- ***auf→mit***:
+  - **ab-**: *kleben*
+  - **auf-**: *gießen*
+  - **aus-**: *legen*
+  - **durch-**: *setzen*
+  - **ver-**: *kleben*
+  - **ein-**: *pinseln*, *schmieren*, *stäuben*, *werfen*
+  - **zu-**: *bauen*, *drücken*, *kleben*, *kleistern*, *pappen*, *schrauben*
+  - **voll-**: *bauen*, *drucken*, *häufen*, *kleben*, *kleckern*, *laden*, *legen*, *malen*, *pinseln*, *schmieren*, *sprühen*, *streuen*, *säen*, *tippen*, *zeichnen*
+  - **be-**: *ballern*, *bauen*, *drucken*, *gießen*, *kleben*, *kleckern*, *kritzeln*, *laden*, *legen*, *malen*, *packen*, *pinseln*, *schmeißen*, *schmieren*, *schreiben*, *schütten*, *spannen*, *sprenkeln*, *spritzen*, *sprühen*, *sticken*, *streichen*, *streuen*, *stäuben*, *säen*, *träufeln*, *tupfen*, *werfen*
+  - **über-**: *bauen*, *drucken*, *gießen*, *kleben*, *pinseln*, *schreiben*, *schütten*, *sprenkeln*, *sprühen*, *stempeln*, *streichen*, *streuen*
+- ***über→mit***:
+  - **über-**: *kleistern*, *malen*, *spannen*, *ziehen*
+- ***vor→mit***:
+  - **ab-**: *hängen*
+  - **ver-**: *hängen*, *nageln*
+  - **zu-**: *hängen*, *nageln*, *parken*, *schweißen*, *stellen*
+- ***um→mit***:
+  - **be-**: *wickeln*
+  - **ein-**: *wickeln*
+  - **um-**: *binden*, *flechten*, *stellen*, *wickeln*
+  - **ver-**: *binden*
+  - **zu-**: *binden*
+- ***ø→in***:
+  - **be-**: *graben*
+  - **fest-**: *bügeln*, *schreiben*
+  - **ein-**: *bohren*, *bügeln*, *fräsen*, *gravieren*, *kneten*, *montieren*, *nähen*, *reiben*, *rühren*, *schließen*, *stanzen*, *sticken*
+- ***mit→in***:
+  - **be-**: *schreiben*
+  - **ein-**: *backen*, *bauen*, *flechten*, *füllen*, *massieren*, *mischen*, *prägen*, *weben*
+  - **ver-**: *backen*, *bauen*, *heizen*, *weben*
+- ***ø→an***:
+  - **fest-**: *binden*, *heften*, *kitten*, *kleben*, *leimen*, *löten*, *nähen*, *schweißen*
+- ***mit→an***:
+  - **ver-**: *füttern*, *impfen*
+- ***aus→ø***:
+  - **aus-**: *baggern*, *bürsten*, *fegen*, *kippen*, *klopfen*, *kratzen*, *laden*, *lecken*, *löffeln*, *nehmen*, *packen*, *pressen*, *pumpen*, *pusten*, *quetschen*, *rauben*, *räumen*, *saugen*, *schaben*, *schaufeln*, *schöpfen*, *schütten*, *spülen*, *trinken*, *wringen*, *wischen*
+  - **ent-**: *laden*, *leeren*, *packen*
+  - **leer-**: *bestellen*, *fischen*, *fressen*, *kaufen*, *knabbern*, *kratzen*, *löffeln*, *nuckeln*, *pumpen*, *rauben*, *räumen*, *saufen*, *saugen*, *schaufeln*, *schlürfen*, *schöpfen*, *schütten*, *stehlen*, *trinken*, *zapfen*
+- ***von→ø***:
+  - **be-**: *erben*, *rauben*, *schneiden*, *stehlen*
+  - **ab-**: *bürsten*, *ernten*, *fegen*, *fressen*, *knabbern*, *kratzen*, *laden*, *lecken*, *melken*, *nagen*, *räumen*, *schaben*, *schmirgeln*, *schrubben*, *spülen*, *stauben*, *tragen*, *tupfen*, *waschen*, *weiden*, *wischen*, *ziehen*
+  - **aus-**: *melken*, *wickeln*
+  - **frei-**: *arbeiten*, *blasen*, *fegen*, *harken*, *kehren*, *klopfen*, *kratzen*, *pusten*, *räumen*, *schaufeln*, *schieben*, *schneiden*, *spülen*, *wischen*
+  - **leer-**: *essen*, *fegen*, *pflücken*
+- ***ø→aus***:
+  - **aus-**: *bügeln*, *bürsten*, *filtern*, *fräsen*, *graben*, *klopfen*, *kämmen*, *pressen*, *quetschen*, *reißen*, *schaben*, *schneiden*, *schütteln*, *sieben*, *sortieren*, *spülen*, *stanzen*, *sägen*, *waschen*
+  - **heraus-**: *bohren*, *filtern*, *fräsen*, *klopfen*, *kämmen*, *schneiden*, *schütteln*
+  - **weg-**: *polieren*, *schleifen*, *schneiden*
+- ***ø→von***:
+  - **ab-**: *brechen*, *feilen*, *fräsen*, *hobeln*, *mähen*, *pellen*, *raspeln*, *reiben*, *schaben*, *schleifen*, *schneiden*, *spülen*, *sägen*, *waschen*, *wischen*, *zupfen*
+  - **herunter-**: *fegen*, *hobeln*, *schaben*, *schütteln*
+  - **weg-**: *bürsten*, *fegen*, *feilen*, *fräsen*, *hobeln*, *putzen*, *reißen*, *saugen*, *schaben*, *schrubben*, *sägen*, *waschen*, *wischen*
+- ***aus→zu***:
+  - **ver-**: *binden*, *formen*, *kneten*, *knüpfen*, *kochen*, *legen*, *mahlen*, *spinnen*, *stricken*
+  - **zer-**: *hacken*, *mahlen*, *quetschen*, *reißen*, *schneiden*, *sägen*
+- ***mit→mit***:
+  - **ver-**: *mengen*, *mischen*
+- ***gegen→mit***:
+  - **ver-**: *tauschen*, *wechseln*
+- ***gegen→gegen***:
+  - **aus-**: *tauschen*, *wechseln*
+- ***von→von***:
+  - **ab-**: *lösen*, *trennen*
+
+## Unmarked alternation without a preverb {.unnumbered}
+
+There is also a smaller, but still substantial, group of verbs that do not need a preverb to allow for an object exchange. Here exactly the same verb can be used with two different syntactic constructions, involving accusative objects representing different roles and different preposition for the other role. These verbs are grouped here by the usage of prepositions. However, note that the order of the prepositions in this list is not determined. The prepositions are simply listed in a convenient order.
 
 - ***ø/an***: *kitten*, *leimen*, *löten*, *montieren*, *nähen*, *schweißen*
 - ***ø/auf***: *drucken*, *kleben*, *malen*, *nähen*, *spritzen*, *stanzen*, *sticken*, *streuen*, *tätowieren*, *zeichnen*
 - ***mit/auf***: *gießen*, *hauen*, *schmieren*, *streichen*
-
 - ***ø/in***: *bohren*, *brechen*, *bügeln*, *flechten*, *fräsen*, *gravieren*, *sägen*, *schneiden*, *spachteln*, *stanzen*, *stopfen*
 - ***mit/in***: *füllen*, *füttern*, *packen*, *stopfen*
-
 - ***ø/aus***: *brechen*, *bügeln*, *bürsten*, *filtern*, *kämmen*, *klopfen*, *leeren*, *lesen (aussortieren)*, *polieren*, *pressen*, *quetschen*, *reiben*, *saugen*, *sieben*, *stanzen*, *waschen*, *zupfen*
-
 - ***ø/von***: *bürsten*, *fegen*, *harken*, *hobeln*, *mähen*, *putzen*, *rupfen*, *schaben*, *schälen*, *scheren*, *scheuern*, *schrubben*, *spülen*, *wischen*
-
 - ***von/in***: *brechen*, *hacken*, *reißen*, *sägen*, *schneiden*
 - ***aus/zu***: *binden*, *drehen*, *falten*, *filzen*, *flechten*, *formen*, *fräsen*, *gießen*, *hacken*, *häkeln*, *hobeln*, *kneten*, *knoten*, *knüpfen*, *kochen*, *legen*, *mahlen*, *meißeln*, *nähen*, *pressen*, *rollen*, *sägen*, *schmieden*, *schneiden*, *schnitzen*, *spalten*, *spinnen*, *stanzen*, *stricken*, *weben*
-
 - ***mit/mit***: *bekanntmachen*, *gleichsetzen*, *kombinieren*, *koppeln*, *mengen*, *mischen*, *verdrillen*, *vereinen*, *vereinigen*, *vergleichen*, *verheiraten*, *vernetzen*, *verquirlen*, *verschmelzen*, *versöhnen*
 - ***gegen/gegen***: *stoßen*, *tauschen*, *wechseln*
 - ***von/von***: *abgrenzen*, *abkoppeln*, *abkuppeln*, *entflechten*, *entkoppeln*, *entkuppeln*, *lösen*, *losmachen*, *scheiden*, *separieren*, *trennen*, *unterscheiden*
 
+# References {.unnumbered}

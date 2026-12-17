@@ -8,7 +8,7 @@ margin-left: 4cm
 margin-right: 4cm
 
 # citeproc settings
-citation-style: pandoc/settings/unified.csl
+citation-style: settings/unified.csl
 link-citations: true
 
 # pandoc-crossref settings
