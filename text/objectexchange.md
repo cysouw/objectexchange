@@ -1,6 +1,8 @@
-## Abstract {.unnumbered}
+**Abstract**
 
-more than 500 different alternations (different in which verb ist used, which preverbs and which prepositions), involving more than 200 different German verbs.
+Object exchange is a syntactic alternation in which the same verb can be used with direct objects representing different roles. The widely discussed "locative alternation" is just one of several kinds of object exchange. This paper analyses object exchange in German more broadly, based on a collection of more than 500 alternations involving over 200 verbs. On the basis of their formal characteristics, these alternations are divided into 13 types. The types can be characterised semantically along three dimensions: (i) joining vs. splitting action, (ii) individuation of the objects, and (iii) the spatial relation between the objects. These semantic dimensions do not define the categories, however; they are proposed as a post hoc generalisation, as they have limited predictive power concerning which verbs allow for which alternations. Nor does this semantic characterisation describe the semantics of individual verbs, since many verbs occur in multiple alternations with lots of variation. More broadly, the paper reconsiders the relation between linguistic form and semantic generalisations in linguistic research.
+
+# Defining object exchange
 
 The question in what aspects of the content motivates the possibility to express basically the same content in two different ways. The alternation is not always possible, even for highly similar verbs that might allow for one of the the two sides of the alternation, but not the other. Also, for the verbs that do allow the alternation, the choice of object is restrictre (often highly restricted), the current collection only consists of examples that do work. An even larger study would have to take into account the negative counterpart, ie the objects and verbs that do not work.
 
@@ -9,8 +11,6 @@ Generalisations: the relation between the objects is the main organising princip
 - Agent manipulating two objects
 - two inanimate object (only a few examples with animate objects, which seem to be corner cases: verkuppeln, bekanntmachen, verheiraten, versöhnen)
 - relations between the objects: part/whole, transformation (parts become whole/whole becomes parts) and symmetric interchangeability of the objects
-
-# Defining object exchange
 
 # Data
 
@@ -61,7 +61,7 @@ Dimension of "Individuation of the objects"
 
 This appendix lists all German verbs attested with object exchange. They are organised by their linguistic marking, which serves as the primary basis for classification in this paper. Any semantic characterisation given in the paper is a secondary interpretation of these groups, not a defining property. The complete dataset, including example constructions, is available as a CSV file at <http://cysouw.github.io/objectexchange/examples.csv>. A web interface for convenient perusal of the data is also available at <http://cysouw.github.io/objectexchange/data.html>.
 
-## Alternation with a preverb {.unnumbered}
+**Alternation with a preverb**
 
 In German, most examples of object exchange are marked by the addition of a preverb, known in the German grammatical tradition as either a separable *Verbpartikel* or a fixed *Verbpräfix*. Following Booij & Van Kemenade [-@booij2003b], these two morphologically distinct groups are referred to here as ~~preverbs~~. The presence of a preverb establishes a clear markedness direction: the bare verb is the unmarked counterpart, and the verb with a preverb is the marked counterpart. Each example of object exchange can thus be characterised by three formal features: (i) the preverb used, (ii) the preposition used with the unmarked alternant, and (iii) the preposition used with the marked alternant. The combination of prepositions in the two alternants appears most amenable to semantic characterisation and is therefore used as the primary basis for grouping in this list.
 
@@ -148,7 +148,7 @@ In German, most examples of object exchange are marked by the addition of a prev
 - ***von→von***:
   - **ab-**: *lösen*, *trennen*
 
-## Unmarked alternation without a preverb {.unnumbered}
+**Unmarked alternation without a preverb**
 
 There is also a smaller, but still substantial, group of verbs that do not need a preverb to allow for an object exchange. Here exactly the same verb can be used with two different syntactic constructions, involving accusative objects representing different roles and different preposition for the other role. These verbs are grouped here by the usage of prepositions. However, note that the order of the prepositions in this list is not determined. The prepositions are simply listed in a convenient order.
 
