@@ -4,6 +4,27 @@ Object exchange is a syntactic alternation in which the same verb can be used wi
 
 # Defining object exchange
 
+The phenomenon of ~~object exchange~~ is defined here as a generalisation of the better-known locative alternation, which became widely discussed in linguistics following Levin [-@levin1993: 49], who presents [@next] as a typical example of this alternation. In later unpublished work, Levin [@levin2006; @levin2006a] proposed generalising various similar alternations under the term ~~object alternation~~. I follow her approach, but I consider the name insufficiently specific. Many alternations involve an object, as in object demotion ("antipassive") or object promotion ("applicative"). By contrast, the defining characteristic of the phenomenon examined here is that both sides of the alternation contain a direct object, even though these objects represent different semantic roles. In addition, either object can typically, though not invariably, be retained after the alternation in a demoted form, usually an adpositional phrase. This syntactic characterisation motivates my proposed name, ~~object exchange~~.
+
+::: ex
+- Jack sprayed paint on the wall.
+- Jack sprayed the wall with paint.
+:::
+
+A crucial definitional aspect of object exchange is that the exchanged objects are both direct objects. In German this can straightforwardly be operationalised by only considering accusatively marked objects. This definitional property excludes for example the dative alternation [@next] from consideration. Although the dative alternation in English [@next a] might at first glance appear as if an object is exchanged, the German equivalent [@next b] clearly indicates that in fact there is no exchange at all, but only the marking of a single role (the recipient) is changed, both in form (between dative and prepositional) and position (between before and after the direct object). The direct/accusative object is simply not changed at all.
+
+::: ex
+- Jill gave [her friend] a book. \
+  Jill gave a book [to her friend].
+- Johanna gab [ihrer Freundin] ein Buch. \
+  Johanna gab ein Buch [an ihrer Freundin].
+:::
+
+- German preverbs
+- sometimes preposition not expressible
+- optionality of prepositional phrases: probably not relevant, only obligatory in caused movement constructions
+- content of object nouns important, but not yet included in this research
+
 The question in what aspects of the content motivates the possibility to express basically the same content in two different ways. The alternation is not always possible, even for highly similar verbs that might allow for one of the the two sides of the alternation, but not the other. Also, for the verbs that do allow the alternation, the choice of object is restrictre (often highly restricted), the current collection only consists of examples that do work. An even larger study would have to take into account the negative counterpart, ie the objects and verbs that do not work.
 
 Generalisations: the relation between the objects is the main organising principls
@@ -30,13 +51,13 @@ not included: alternations with dative case
 
 # Classification of forms
 
-![Major categories of object exchange in German as defined by the ordered occurrence of prepositions. The alternation *aus→zu* is subdivided according to the preverb use (*ver-* vs. *zer-*), reflecting the general semantic tendencies discussed later. The category towards the top left contains five different prepositional alternations all ending with *mit*. Although these could be treated separated, grouping them more clearly illustrates the general structure of object exchange. Lines connect categories that share verbs, as summarised in [@fig:connectingverbs]. The placement of the categories anticipates their approximate semantic characterisation, as summarised in [@fig:semantics].](figures/prepositions){#fig:prepositions}
+![Major categories of object exchange in German as defined by the ordered occurrence of prepositions. The alternation *aus→zu* is subdivided according to the preverb use (*ver-* vs. *zer-*), reflecting the general semantic tendencies discussed later. The single category towards the top left contains five different prepositional alternations all ending with *mit*. Although these could be treated separated, grouping them more clearly illustrates the general structure of object exchange. Lines connect categories that share verbs, as summarised in [@fig:connectingverbs]. The dots represent unmarked alternations, placed inbetween the possible directional options. The placement of the categories in the figure anticipates their approximate semantic characterisation, as summarised in [@fig:semantics].](figures/prepositions){#fig:prepositions}
 
-![tmp](figures/connectingverbs){#fig:connectingverbs}
+![Verbs that allow for different kinds of object exchange are used to establish links between the various categories. The categories that are not connected at all are left out of this figure (cf. the right side of [@fig:prepositions]). The edges of this graph were established by first considering only verbs that allow for exactly two different kinds of alternations. For verbs that allow for more than two different kinds of alternations, the minimal number of new edges were added.](figures/connectingverbs){#fig:connectingverbs}
 
-![tmp](figures/illustrativeverbs){#fig:illustrativeverbs}
+![Some verbs allow for many different kind of alternations. A few illustrative such verbs are shown in this figure to show the widely varying extend of object exchanges that are possible with individual verbs.](figures/illustrativeverbs){#fig:illustrativeverbs}
 
-![tmp](figures/preverbs){#fig:preverbs}
+![The distribution of preverbs as used in the thirteen categories established by the usage of prepositions (cf. [@fig:prepositions]). A few rarely attested preverbs are not included here. Many preverbs occur in multiple kinds of object exchange, but there are almost no preverbs crossing between the top half and the bottom half of the figure. Only *aus-* captures alternations in both halves, representing the polysemy of the preverb *aus-*, both describes an action that changes the position of an object "to the outside" (e.g. *ausgraben, ausquetschen, auswaschen*) at the bottom half of the figure, but also an action "to completely cover (the inside of) an object with a filling" (e.g. *ausmalen, ausgießen, ausstopfen*) in the top half of the figure.](figures/preverbs){#fig:preverbs}
 
 # Semantic characterisation
 
@@ -66,34 +87,34 @@ This appendix lists all German verbs attested with object exchange. They are org
 In German, most examples of object exchange are marked by the addition of a preverb, known in the German grammatical tradition as either a separable *Verbpartikel* or a fixed *Verbpräfix*. Following Booij & Van Kemenade [-@booij2003b], these two morphologically distinct groups are referred to here as ~~preverbs~~. The presence of a preverb establishes a clear markedness direction: the bare verb is the unmarked counterpart, and the verb with a preverb is the marked counterpart. Each example of object exchange can thus be characterised by three formal features: (i) the preverb used, (ii) the preposition used with the unmarked alternant, and (iii) the preposition used with the marked alternant. The combination of prepositions in the two alternants appears most amenable to semantic characterisation and is therefore used as the primary basis for grouping in this list.
 
 - ***in→mit***:
+  - **be-**: *füllen*, *pflanzen*
   - **ab-**: *füllen*
   - **auf-**: *füllen*
-  - **er-**: *stechen*
-  - **aus-**: *gießen*, *kleben*, *stopfen*, *streichen*
-  - **be-**: *füllen*, *pflanzen*
+  - **aus-**: *gießen*, *kleben*, *malen*, *mauern*, *schmieren*, *stopfen*, *streichen*
   - **durch-**: *mischen*, *weben*
   - **ein-**: *reiben*, *streuen*
+  - **er-**: *stechen*
   - **über-**: *füllen*, *laden*
   - **ver-**: *bauen*, *füllen*, *mauern*, *rauchen*, *rühren*, *schmieren*, *schütten*, *stellen*, *stopfen*
-  - **zu-**: *füllen*, *mauern*, *schaufeln*, *schmieren*, *schütten*, *spachteln*, *stopfen*
   - **voll-**: *füllen*, *gießen*, *packen*, *pflanzen*, *pumpen*, *pusten*, *räumen*, *schaufeln*, *schenken*, *schreiben*, *schöpfen*, *schütten*, *stecken*, *stellen*, *stopfen*, *tanken*, *werfen*, *zapfen*
+  - **zu-**: *füllen*, *mauern*, *schaufeln*, *schmieren*, *schütten*, *spachteln*, *stopfen*
 - ***an→mit***:
   - **an-**: *malen*
   - **be-**: *ballern*, *hängen*, *liefern*
-  - **voll-**: *hängen*, *kritzeln*, *spritzen*
   - **über-**: *schwemmen*
   - **ver-**: *binden*, *flechten*, *knoten*, *knüpfen*, *kuppeln*, *leimen*, *löten*, *nieten*, *schrauben*, *schweißen*
+  - **voll-**: *hängen*, *kritzeln*, *spritzen*
 - ***auf→mit***:
   - **ab-**: *kleben*
   - **auf-**: *gießen*
   - **aus-**: *legen*
-  - **durch-**: *setzen*
-  - **ver-**: *kleben*
-  - **ein-**: *pinseln*, *schmieren*, *stäuben*, *werfen*
-  - **zu-**: *bauen*, *drücken*, *kleben*, *kleistern*, *pappen*, *schrauben*
-  - **voll-**: *bauen*, *drucken*, *häufen*, *kleben*, *kleckern*, *laden*, *legen*, *malen*, *pinseln*, *schmieren*, *sprühen*, *streuen*, *säen*, *tippen*, *zeichnen*
   - **be-**: *ballern*, *bauen*, *drucken*, *gießen*, *kleben*, *kleckern*, *kritzeln*, *laden*, *legen*, *malen*, *packen*, *pinseln*, *schmeißen*, *schmieren*, *schreiben*, *schütten*, *spannen*, *sprenkeln*, *spritzen*, *sprühen*, *sticken*, *streichen*, *streuen*, *stäuben*, *säen*, *träufeln*, *tupfen*, *werfen*
+  - **durch-**: *setzen*
+  - **ein-**: *pinseln*, *schmieren*, *stäuben*, *werfen*
+  - **ver-**: *kleben*
+  - **voll-**: *bauen*, *drucken*, *häufen*, *kleben*, *kleckern*, *laden*, *legen*, *malen*, *pinseln*, *schmieren*, *sprühen*, *streuen*, *säen*, *tippen*, *zeichnen*
   - **über-**: *bauen*, *drucken*, *gießen*, *kleben*, *pinseln*, *schreiben*, *schütten*, *sprenkeln*, *sprühen*, *stempeln*, *streichen*, *streuen*
+  - **zu-**: *bauen*, *drücken*, *kleben*, *kleistern*, *pappen*, *schrauben*
 - ***über→mit***:
   - **über-**: *kleistern*, *malen*, *spannen*, *ziehen*
 - ***vor→mit***:
@@ -108,8 +129,8 @@ In German, most examples of object exchange are marked by the addition of a prev
   - **zu-**: *binden*
 - ***ø→in***:
   - **be-**: *graben*
-  - **fest-**: *bügeln*, *schreiben*
   - **ein-**: *bohren*, *bügeln*, *fräsen*, *gravieren*, *kneten*, *montieren*, *nähen*, *reiben*, *rühren*, *schließen*, *stanzen*, *sticken*
+  - **fest-**: *bügeln*, *schreiben*
 - ***mit→in***:
   - **be-**: *schreiben*
   - **ein-**: *backen*, *bauen*, *flechten*, *füllen*, *massieren*, *mischen*, *prägen*, *weben*
@@ -133,7 +154,7 @@ In German, most examples of object exchange are marked by the addition of a prev
   - **heraus-**: *bohren*, *filtern*, *fräsen*, *klopfen*, *kämmen*, *schneiden*, *schütteln*
   - **weg-**: *polieren*, *schleifen*, *schneiden*
 - ***ø→von***:
-  - **ab-**: *brechen*, *feilen*, *fräsen*, *hobeln*, *mähen*, *pellen*, *raspeln*, *reiben*, *schaben*, *schleifen*, *schneiden*, *spülen*, *sägen*, *waschen*, *wischen*, *zupfen*
+  - **ab-**: *brechen*, *feilen*, *fräsen*, *hobeln*, *mähen*, *pellen*, *rasieren*, *raspeln*, *reiben*, *schaben*, *schleifen*, *schneiden*, *spülen*, *sägen*, *waschen*, *wischen*, *zupfen*
   - **herunter-**: *fegen*, *hobeln*, *schaben*, *schütteln*
   - **weg-**: *bürsten*, *fegen*, *feilen*, *fräsen*, *hobeln*, *putzen*, *reißen*, *saugen*, *schaben*, *schrubben*, *sägen*, *waschen*, *wischen*
 - ***aus→zu***:
@@ -157,7 +178,7 @@ There is also a smaller, but still substantial, group of verbs that do not need 
 - ***mit/auf***: *gießen*, *hauen*, *schmieren*, *streichen*
 - ***ø/in***: *bohren*, *brechen*, *bügeln*, *flechten*, *fräsen*, *gravieren*, *sägen*, *schneiden*, *spachteln*, *stanzen*, *stopfen*
 - ***mit/in***: *füllen*, *füttern*, *packen*, *stopfen*
-- ***ø/aus***: *brechen*, *bügeln*, *bürsten*, *filtern*, *kämmen*, *klopfen*, *leeren*, *lesen (aussortieren)*, *polieren*, *pressen*, *quetschen*, *reiben*, *saugen*, *sieben*, *stanzen*, *waschen*, *zupfen*
+- ***ø/aus***: *brechen*, *bügeln*, *bürsten*, *filtern*, *jäten*, *kämmen*, *klopfen*, *leeren*, *lesen (aussortieren)*, *polieren*, *pressen*, *quetschen*, *reiben*, *saugen*, *sieben*, *stanzen*, *waschen*, *zupfen*
 - ***ø/von***: *bürsten*, *fegen*, *harken*, *hobeln*, *mähen*, *putzen*, *rupfen*, *schaben*, *schälen*, *scheren*, *scheuern*, *schrubben*, *spülen*, *wischen*
 - ***von/in***: *brechen*, *hacken*, *reißen*, *sägen*, *schneiden*
 - ***aus/zu***: *binden*, *drehen*, *falten*, *filzen*, *flechten*, *formen*, *fräsen*, *gießen*, *hacken*, *häkeln*, *hobeln*, *kneten*, *knoten*, *knüpfen*, *kochen*, *legen*, *mahlen*, *meißeln*, *nähen*, *pressen*, *rollen*, *sägen*, *schmieden*, *schneiden*, *schnitzen*, *spalten*, *spinnen*, *stanzen*, *stricken*, *weben*

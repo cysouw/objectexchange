@@ -49,7 +49,6 @@ Join,Composite (part→whole),Surface,drucken,ø,ø,auf,Die Druckerei druckt ein
 Join,Composite (part→whole),Surface,drücken,auf,zu-,mit,Ich habe meinen Finger auf die Wunde gedrückt.,Ich habe die Wunde (mit meinem Finger) zugedrückt.
 Split,Composite (part→whole),Surface,erben,von,be-,ø,Ich erbe die Uhr (von meinem Vater).,Ich beerbe meinen Vater.
 Split,Composite (part→whole),Surface,ernten,von,ab-,ø,Ich ernte die Äpfel vom Baum.,Ich ernte den Baum ab.
-Split,Composite (part→whole),Surface,ernten,von,ab-,ø,Ich ernte die Äpfel von dem Baum.,Ich ernte den Baum ab.
 Split,Composite (part→whole),Surface,essen,von,leer-,ø,Ich esse die Kartoffel (von dem Teller).,Ich esse den Teller leer.
 Join,Transformed,NA,falten,aus,ø,zu,Ich falte ein Schiff aus Papier.,Ich falte Papier zu einem Schiff.
 Split,Composite (part→whole),Interior,fegen,aus,aus-,ø,Ich fege den Schmutz aus der Stube.,Ich fege die Stube aus.
@@ -127,6 +126,7 @@ Split,Intertwined (whole→part),Surface,hobeln,ø,weg-,von,Ich hobele das Brett
 Split,Intertwined (whole→part),Surface,hobeln,ø,herunter-,von,Ich hobele das Brett.,Ich hobele eine Schicht vom Brett herunter.
 Split,Zero,Surface,hobeln,ø,ø,von,Sie hobelte die Kohlrabiknolle.,Sie hobelte dünne Scheiben von einer Kohlrabiknolle.
 Join,Intertwined (whole→part),Surface,impfen,mit,ver-,an,Die Ärztin impft Kinder mit dem Impfstoff.,Die Ärztin verimpft den Impfstoff an Kinder.
+Split,Composite (part→whole),Interior,jäten,ø,ø,aus,Ich jäte das Beet.,Ich jäte das Unkraut aus dem Beet.
 Split,Intertwined (whole→part),Interior,kämmen,ø,aus-,aus,Ich kämme das Fell.,Ich kämme die losen Haare (aus dem Fell) aus.
 Split,Intertwined (whole→part),Interior,kämmen,ø,heraus-,aus,Ich kämme das Haar.,Ich kämme einen Knoten (aus dem Haar) heraus.
 Split,Intertwined (whole→part),Interior,kämmen,ø,ø,aus,Er kämmt deine Haare.,Er kämmt die Läuse aus deinen Haaren.
@@ -216,9 +216,11 @@ Join,Composite (part→whole),Surface,malen,auf,voll-,mit,Ich habe eine Zeichnun
 Join,Composite (part→whole),Surface,malen,auf,be-,mit,Das Kind malt Blumen auf den Teller.,Das Kind bemalt den Teller (mit Blumen).
 Join,Composite (part→whole),Surface,malen,über,über-,mit,Ich male dicke Striche über die alte Schrift.,Ich übermale die alte Schrift (mit dicken Strichen).
 Join,Composite (part→whole),Surface,malen,ø,ø,auf,Ich male ein Schild.,Ich male einen Pfeil auf das Schild.
+Join,Composite (part→whole),Interior,malen,in,aus-,mit,Ich male Fresken in den Saal.,Ich male den Saal mit Fresken aus.
 Join,Intertwined (whole→part),Interior,massieren,mit,ein-,in,Ich habe den Muskel (mit einer Salbe) massiert.,Ich habe die Salbe (in den Muskel) einmassiert.
 Join,Composite (part→whole),Interior,mauern,in,ver-,mit,Die Arbeiter mauern Ziegel in die Türöffnung.,Die Arbeiter vermauern die Türöffnung (mit Ziegeln).
 Join,Composite (part→whole),Interior,mauern,in,zu-,mit,Er mauert Ziegelsteine in das Fensterloch.,Er mauert das Fenster (mit Steinen) zu.
+Join,Composite (part→whole),Interior,mauern,in,aus-,mit,Ich mauere Ziegel in den Brunnen.,Ich mauere den Brunnen mit Ziegeln aus.
 Join,Transformed,NA,meißeln,aus,ø,zu,Ich meißele eine Skulptur aus Stein.,Ich meißele Stein zu einer Skulptur.
 Split,Composite (part→whole),Surface,melken,von,ab-,ø,Ich melke die Milch von der Kuh.,Ich melke die Kuh ab.
 Split,Composite (part→whole),Surface,melken,von,aus-,ø,Ich melke die Milch von der Kuh.,Ich melke die Kuh aus.
@@ -280,6 +282,7 @@ Split,Composite (part→whole),Interior,räumen,aus,aus-,ø,Ich räume die Büch
 Split,Composite (part→whole),Interior,räumen,aus,leer-,ø,Ich räume die Bücher aus dem Regal.,Ich räume das Regal leer.
 Split,Composite (part→whole),Surface,räumen,von,frei-,ø,Die Arbeiter haben die Wrackteile von den Gleisen geräumt.,Die Arbeiter haben die Gleise freigeräumt.
 Split,Composite (part→whole),Surface,räumen,von,ab-,ø,Ich räume das Geschirr vom Tisch.,Ich räume den Tisch ab.
+Split,Composite (part→whole),Surface,rasieren,ø,ab-,von,Ich rasiere mir den Kopf.,Ich rasiere mir die Haare vom Kopf ab.
 Split,Intertwined (whole→part),Surface,raspeln,ø,ab-,von,Ich rasple die Zitrone.,Ich rasple die Schale von der Zitrone ab.
 Split,Composite (part→whole),Interior,rauben,aus,aus-,ø,Ich raube das Gemälde (aus der Wohnung).,Ich raube die Wohnung aus.
 Split,Composite (part→whole),Interior,rauben,aus,leer-,ø,Der Marder raubt die Eier aus dem Nest.,Der Marder raubt das Nest leer.
@@ -340,6 +343,7 @@ Join,Composite (part→whole),Surface,schmieren,auf,be-,mit,Ich schmiere Salbe a
 Join,Composite (part→whole),Surface,schmieren,auf,ein-,mit,Ich schmiere Sonnencreme auf meinen Arm.,Ich schmiere meinen Arm (mit Sonnencreme) ein.
 Join,Composite (part→whole),Interior,schmieren,in,ver-,mit,Ich schmiere Mörtel in die Fugen.,Ich verschmiere die Fugen (mit Mörtel).
 Join,Composite (part→whole),Interior,schmieren,in,zu-,mit,Ich schmiere Spachtelmasse in die Löcher.,Ich schmiere die Löcher (mit Spachtelmasse) zu.
+Join,Composite (part→whole),Interior,schmieren,in,aus-,mit,Ich schmiere Butter in die Backform.,Ich schmiere die Backform mit Butter aus.
 Join,Zero,Surface,schmieren,auf,ø,mit,Ich schmiere Butter auf die Brotscheibe.,Ich schmiere eine Brotscheibe (mit Butter).
 Split,Composite (part→whole),Surface,schmirgeln,von,ab-,ø,Ich schmirgle den Lack von dem Holz.,Ich schmirgle das Holz ab.
 Join,Zero,Interior,schneiden,ø,ø,in,Ich schneide den Teppich.,Ich schneide ein Loch in den Teppich.

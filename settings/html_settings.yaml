@@ -28,7 +28,7 @@ header-includes:
       margin-inline-end: 0;
     }
     figcaption {
-      text-align: center;
+      text-align: justify;
     }
     div.csl-entry {
       text-align: justify;
