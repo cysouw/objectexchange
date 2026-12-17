@@ -17,7 +17,7 @@ Spray/Load (on-with), Clear (from-of), Wipe (off-ø)
 
 Creation and Transformation: Material/Product (out of-into), Total Transformation, Image Impression (on-with)
 
-https://web.stanford.edu/~bclevin/dgfs06evstr.pdf
+reframing in [@levin2006; @levin2006a]
 
 (26) Locative Alternation — ‘putting’ subtype: ("Spray/Load")
 a. Jill sprayed paint on the wall.
@@ -54,6 +54,8 @@ with/against -> voll ??? Ich schlage die Wand mit einem Stock, Ich schlage den S
 
 "Wipe" alternation: Helen wiped the fingerprints off the wall. / Helen wiped the wall (*of the finger-
 prints) -> leer/frei ???
+
+swarm alternation: introduced in [@levin1993: 53-55], new discussion in [@hole2026]
 
 Literature: [@brinkmann1997][@laffut1998][@kordoni2003][@dewell2004][@iwata2008][@beavers2017]
 
