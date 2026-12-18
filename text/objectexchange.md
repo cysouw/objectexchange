@@ -1,3 +1,5 @@
+\newpage
+
 **Abstract**
 
 Object exchange is a syntactic alternation in which the same verb can be used with direct objects representing different roles. The widely discussed "locative alternation" is just one of several kinds of object exchange. This paper analyses object exchange in German more broadly, based on a collection of more than 500 alternations involving over 200 verbs. On the basis of their formal characteristics, these alternations are divided into 13 types. The types can be characterised semantically along three dimensions: (i) joining vs. splitting action, (ii) individuation of the objects, and (iii) the spatial relation between the objects. These semantic dimensions do not define the categories, however; they are proposed as a post hoc generalisation, as they have limited predictive power concerning which verbs allow for which alternations. Nor does this semantic characterisation describe the semantics of individual verbs, since many verbs occur in multiple alternations with lots of variation. More broadly, the paper reconsiders the relation between linguistic form and semantic generalisations in linguistic research.
@@ -11,7 +13,7 @@ The phenomenon of ~~object exchange~~ is defined here as a generalisation of the
 - Jack sprayed the wall with paint.
 :::
 
-A crucial definitional aspect of object exchange is that the exchanged objects are both direct objects. In German this can straightforwardly be operationalised by only considering accusatively marked objects. This definitional property excludes for example the dative alternation [@next] from consideration. Although the dative alternation in English [@next a] might at first glance appear as if an object is exchanged, the German equivalent [@next b] clearly indicates that in fact there is no exchange at all, but only the marking of a single role (the recipient) is changed, both in form (between dative and prepositional) and position (between before and after the direct object). The direct/accusative object is simply not changed at all.
+A crucial definitional aspect of object exchange is that the exchanged objects are both direct objects. In German this can straightforwardly be operationalised by only considering accusatively marked objects. This definitional property excludes for example the dative alternation [@next] from consideration. Although the dative alternation in English [@next a] might at first glance appear as if an object is exchanged, the German equivalent [@next b] clearly indicates that in fact there is no exchange at all, as only the marking of a single role (the recipient) is changed, both in form (between dative and prepositional) and position (between before and after the direct object). The direct/accusative object is simply not changed at all.
 
 ::: ex
 - Jill gave [her friend] a book. \
@@ -20,28 +22,40 @@ A crucial definitional aspect of object exchange is that the exchanged objects a
   Johanna gab ein Buch [an ihrer Freundin].
 :::
 
+For an alternation to qualify as object exchange, the two constructions must use the same verb stem and the same subject, but their direct objects must express different roles in the event. In addition, at least one of the roles not marked as a direct object must be expressible in a demoted form, which in Germanic languages means using a prepositional phrase. Example [@next a] shows an alternation in which both demoted roles can be expressed as prepositional phrases. In [@next b], one of the demoted roles (*Staub* 'dust') cannot be expressed as a prepositional phrase. Some of these prepositional phrases are obligatory, while others are optional, as indicated by round brackets. Example [@next c] illustrates that both prepositional phrases can also be optional. However, the current assessments of optionality in the data remain tentative, as there is no clear criterion for determining optionality and there appears to be considerable lexical and contextual variation.
+
+::: ex
+- Ich fülle Wasser in den Eimer. \
+  Ich fülle den Eimer (mit Wasser).
+- Ich bürste den Mantel. \
+  Ich bürste den Staub vom Mantel.
+- Ich knete eine Teig (aus Mehl und Wasser). \
+  Ich knete Mehl und Wasser (zu einem Teig).
+:::
+
+Object exchange requires at least the possibility of explicit demotion. This criterion is important because a single verb can allow different direct objects expressing different roles without allowing any of these roles to be expressed as a prepositional phrase alongside another direct object. For example, the verb *spielen* 'to play' [@next] can be used with direct objects expressing various roles, but none of these roles can be retained as a demoted prepositional phrase alongside another role as direct object. Such changes in roles, without a corresponding demoted prepositional phrase, do not count as object exchange as defined in this paper.
+
+::: ex
+- Der Musiker spielt den Dudelsack. \
+  (= playing a musical instrument)
+- Der DJ spielt die Platte. \
+  (= playing a physical object with a sound recording)
+- Das Ensemble spielte den letzten Akt. \
+  (= playing a part of a theater performance)
+- Die Freunde spielen Billard. \
+  (= playing a game)
+:::
+
 - German preverbs
-- sometimes preposition not expressible
-- optionality of prepositional phrases: probably not relevant, only obligatory in caused movement constructions
 - content of object nouns important, but not yet included in this research
 
 The question in what aspects of the content motivates the possibility to express basically the same content in two different ways. The alternation is not always possible, even for highly similar verbs that might allow for one of the the two sides of the alternation, but not the other. Also, for the verbs that do allow the alternation, the choice of object is restrictre (often highly restricted), the current collection only consists of examples that do work. An even larger study would have to take into account the negative counterpart, ie the objects and verbs that do not work.
 
-Generalisations: the relation between the objects is the main organising principls
-
-- Agent manipulating two objects
-- two inanimate object (only a few examples with animate objects, which seem to be corner cases: verkuppeln, bekanntmachen, verheiraten, versöhnen)
-- relations between the objects: part/whole, transformation (parts become whole/whole becomes parts) and symmetric interchangeability of the objects
-
-# Data
+# Data collection
 
 not included, because both derived from "Ich beiße in den Zweiback", which does not have an accusative argument. *beißen* can have an accusative, but only in the specific meaning of an animal biting someone "der Floh hat den Jungen gebissen".
 
 - Ich beiße ein Stück vom Zwiebach ab. Ich zerbeiße den Zweiback.
-
-also not included: different objects possible, but not in alternation with prepositions:
-
-- Ich jäte Unkraut. Ich jäte das Beet.
 
 not included: the strange case of *graben*
 
@@ -50,6 +64,12 @@ not included: prefix *zusammen-*
 not included: alternations with dative case
 
 # Classification of forms
+
+Generalisations: the relation between the objects is the main organising principls
+
+- Agent manipulating two objects
+- two inanimate object (only a few examples with animate objects, which seem to be corner cases: verkuppeln, bekanntmachen, verheiraten, versöhnen)
+- relations between the objects: part/whole, transformation (parts become whole/whole becomes parts) and symmetric interchangeability of the objects
 
 ![Major categories of object exchange in German as defined by the ordered occurrence of prepositions. The alternation *aus→zu* is subdivided according to the preverb use (*ver-* vs. *zer-*), reflecting the general semantic tendencies discussed later. The single category towards the top left contains five different prepositional alternations all ending with *mit*. Although these could be treated separated, grouping them more clearly illustrates the general structure of object exchange. Lines connect categories that share verbs, as summarised in [@fig:connectingverbs]. The dots represent unmarked alternations, placed inbetween the possible directional options. The placement of the categories in the figure anticipates their approximate semantic characterisation, as summarised in [@fig:semantics].](figures/prepositions){#fig:prepositions}
 
@@ -76,7 +96,9 @@ Dimension of "Individuation of the objects"
 - Intertwined Objects
 - Transformed Objects
 
-![tmp](figures/semantics){#fig:semantics}
+![Semantic characterisation of the formal categories of object exchange. The main distinction is between actions that join the objects (top) and those that split them (bottom). Cross-cutting this distinction, the horizontal dimension comprises four categories, roughly reflecting the relative individuation of the two objects: (i) The objects can be completely separate and merely "meet" in the action ("Symmetric"). (ii) The objects can be separate entities in a part-whole relationship that are in some way connected or disconnected through the action ("Composite"). In these alternations, the part is consistently the unmarked object and the whole the marked object. (iii) The objects can be in a part-whole relationship in which the part is more closely integrated into the whole ("Intertwined"). In these alternations, the whole is consistently the unmarked object and the part the marked object. (iv) One of the objects can be a whole that is completely formed from or transformed into parts ("Transformed"). A third dimension, "Interior vs. Surface", cross-cuts the join/split and composite/intertwined distinctions and describes the location where the two objects interact.](figures/semantics){#fig:semantics}
+
+# Outlook
 
 # Appendix {.unnumbered}
 
@@ -103,7 +125,7 @@ In German, most examples of object exchange are marked by the addition of a prev
   - **be-**: *ballern*, *hängen*, *liefern*
   - **über-**: *schwemmen*
   - **ver-**: *binden*, *flechten*, *knoten*, *knüpfen*, *kuppeln*, *leimen*, *löten*, *nieten*, *schrauben*, *schweißen*
-  - **voll-**: *hängen*, *kritzeln*, *spritzen*
+  - **voll-**: *hängen*, *spritzen*
 - ***auf→mit***:
   - **ab-**: *kleben*
   - **auf-**: *gießen*
@@ -112,7 +134,7 @@ In German, most examples of object exchange are marked by the addition of a prev
   - **durch-**: *setzen*
   - **ein-**: *pinseln*, *schmieren*, *stäuben*, *werfen*
   - **ver-**: *kleben*
-  - **voll-**: *bauen*, *drucken*, *häufen*, *kleben*, *kleckern*, *laden*, *legen*, *malen*, *pinseln*, *schmieren*, *sprühen*, *streuen*, *säen*, *tippen*, *zeichnen*
+  - **voll-**: *bauen*, *drucken*, *häufen*, *kleben*, *kleckern*, *kritzeln*, *laden*, *legen*, *malen*, *pinseln*, *schmieren*, *sprühen*, *streuen*, *säen*, *tippen*, *zeichnen*
   - **über-**: *bauen*, *drucken*, *gießen*, *kleben*, *pinseln*, *schreiben*, *schütten*, *sprenkeln*, *sprühen*, *stempeln*, *streichen*, *streuen*
   - **zu-**: *bauen*, *drücken*, *kleben*, *kleistern*, *pappen*, *schrauben*
 - ***über→mit***:
