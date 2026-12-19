@@ -46,22 +46,36 @@ Object exchange requires at least the possibility of explicit demotion. This cri
   (= playing a game)
 :::
 
-- German preverbs
-- content of object nouns important, but not yet included in this research
+Both the English and German examples discussed previously are "zero" marked, in that there is no explicit markedness directionality between the two alternants, i.e. they are ~~covert alternations~~ [@zuniga2019: Ch. 6]. However, different from English, examples of object exchange in German are often explicitly marked on the verb. For example, the alternation in [@next] is at one side marked with the prefix *be-*. Because of this difference between a verb *bauen* 'to build' [@next a] and *be-bauen* 'build on, develop, cultivate' [@next b], this German alternation has an explicit morphological direction. This direction will play a crucial role in the analysis of different kinds of object exchange in German.
 
-The question in what aspects of the content motivates the possibility to express basically the same content in two different ways. The alternation is not always possible, even for highly similar verbs that might allow for one of the the two sides of the alternation, but not the other. Also, for the verbs that do allow the alternation, the choice of object is restrictre (often highly restricted), the current collection only consists of examples that do work. An even larger study would have to take into account the negative counterpart, ie the objects and verbs that do not work.
+::: ex
+- Die Baufirma baut Häuser (auf das Grundstück).
+- Die Baufirma bebaut das Grundstück (mit Häusern).
+:::
+
+Syntactically, German has several types of such prefixes. Following Booij & Van Kemenade [-@booij2003b], I refer to these elements as ~~preverbs~~. In object-exchange constructions, I distinguish three types: (i) inseparable prefixes, called *Verbpräfixe* in the German grammatical tradition, chiefly *ver-*, *be-*, and *über-*, with less frequent *zer-*, *ent-*, *durch-*, and *um-*, as well as a single example with *er-*; (ii) separable particles, called *Verbpartikeln*, many of which also function as prepositions, especially *aus-*, *ab-*, *ein-*, and *zu-*, with occasional examples of *auf-* and *an-*; and (iii) separable adverb-like elements *fest-*, *frei-*, *leer-*, *voll-*, *weg-*, *heraus-*, *herein-*, and *herunter-*. These attested elements represent only a subset of the possible preverbs in German, and it remains unclear why only this subset occurs in object-exchange constructions.
+
+The alternation is not freely available to every object with each verb. Even when a verb permits object exchange, the choice of object in each construction is restricted and can be highly specific to the verb and its meaning. The current collection records only positive examples: it includes combinations that are judged to work, but does not systematically document those that are unacceptable or unavailable. A fuller study would need to investigate this negative evidence by testing which verbs and objects fail to participate, and under what conditions. Such an investigation would help establish the limits of object exchange, rather than describing only the combinations that are possible.
+
+Previous research on German: [@brinkmann1997; @laffut1998; @kordoni2003]
+Research questions?
+
+The question in what aspects of the content motivates the possibility to express basically the same content in two different ways. The alternation is not always possible, even for highly similar verbs that might allow for one of the the two sides of the alternation, but not the other. 
 
 # Data collection
 
 not included, because both derived from "Ich beiße in den Zweiback", which does not have an accusative argument. *beißen* can have an accusative, but only in the specific meaning of an animal biting someone "der Floh hat den Jungen gebissen".
 
-- Ich beiße ein Stück vom Zwiebach ab. Ich zerbeiße den Zweiback.
+- Ich beiße ein Stück vom Zwiebach ab.
+- Ich zerbeiße den Zweiback.
 
 not included: the strange case of *graben*
 
 not included: prefix *zusammen-*
 
 not included: alternations with dative case
+
+Given the rapid development of artificial agents, it is worth briefly explaining the role they played in preparing this research. I initially compiled a collection of object-exchange examples manually, as documented in Cysouw [-@cysouw2023: see §3.19 and §3.20 for an overview]. Using this collection as a starting point, I asked Copilot in VS Code to search the DWDS dictionary and other online sources for additional candidate examples, which I checked myself. I also used Copilot to (i) check the consistency of the data and the appendix, (ii) prepare an HTML interface to the data, and (iii) check this text for grammatical errors and suggest stylistic improvements. Needless to say that I alone remain responsible for every word in this paper and every example in the dataset.
 
 # Classification of forms
 
@@ -153,9 +167,11 @@ In German, most examples of object exchange are marked by the addition of a prev
   - **be-**: *graben*
   - **ein-**: *bohren*, *bügeln*, *fräsen*, *gravieren*, *kneten*, *montieren*, *nähen*, *reiben*, *rühren*, *schließen*, *stanzen*, *sticken*
   - **fest-**: *bügeln*, *schreiben*
+  - **hinein-**: *bohren*, *bügeln*, *fräsen*, *gravieren*, *kneten*, *reiben*, *rühren*, *sticken*
 - ***mit→in***:
   - **be-**: *schreiben*
   - **ein-**: *backen*, *bauen*, *flechten*, *füllen*, *massieren*, *mischen*, *prägen*, *weben*
+  - **hinein-**: *bauen*, *flechten*, *füllen*, *massieren*, *weben*
   - **ver-**: *backen*, *bauen*, *heizen*, *weben*
 - ***ø→an***:
   - **fest-**: *binden*, *heften*, *kitten*, *kleben*, *leimen*, *löten*, *nähen*, *schweißen*
@@ -173,11 +189,11 @@ In German, most examples of object exchange are marked by the addition of a prev
   - **leer-**: *essen*, *fegen*, *pflücken*
 - ***ø→aus***:
   - **aus-**: *bügeln*, *bürsten*, *filtern*, *fräsen*, *graben*, *klopfen*, *kämmen*, *pressen*, *quetschen*, *reißen*, *schaben*, *schneiden*, *schütteln*, *sieben*, *sortieren*, *spülen*, *stanzen*, *sägen*, *waschen*
-  - **heraus-**: *bohren*, *filtern*, *fräsen*, *klopfen*, *kämmen*, *schneiden*, *schütteln*
+  - **heraus-**: *bohren*, *bürsten*, *filtern*, *fräsen*, *graben*, *kämmen*, *klopfen*, *pressen*, *quetschen*, *reißen*, *sägen*, *schaben*, *schneiden*, *schütteln*, *sieben*, *spülen*, *stanzen*, *waschen*
   - **weg-**: *polieren*, *schleifen*, *schneiden*
 - ***ø→von***:
   - **ab-**: *brechen*, *feilen*, *fräsen*, *hobeln*, *mähen*, *pellen*, *rasieren*, *raspeln*, *reiben*, *schaben*, *schleifen*, *schneiden*, *spülen*, *sägen*, *waschen*, *wischen*, *zupfen*
-  - **herunter-**: *fegen*, *hobeln*, *schaben*, *schütteln*
+  - **herunter-**: *brechen*, *bürsten*, *fegen*, *fräsen*, *hobeln*, *schaben*, *schleifen*, *schneiden*, *schütteln*, *spülen*, *waschen*, *wischen*
   - **weg-**: *bürsten*, *fegen*, *feilen*, *fräsen*, *hobeln*, *putzen*, *reißen*, *saugen*, *schaben*, *schrubben*, *sägen*, *waschen*, *wischen*
 - ***aus→zu***:
   - **ver-**: *binden*, *formen*, *kneten*, *knüpfen*, *kochen*, *legen*, *mahlen*, *spinnen*, *stricken*

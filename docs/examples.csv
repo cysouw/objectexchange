@@ -1,5 +1,7 @@
 ACTION,INDIVIDUATION,LOCATION,VERB,PREP1,PREFIX,PREP2,EXAMPLE1,EXAMPLE2
 Split,Symmetric,NA,abgrenzen,von,ø,von,Die Hecke grenzt meinen Garten (vom Nachbargarten) ab.,Die Hecke grenzt den Nachbargarten (von meinem Garten) ab.
+Split,Symmetric,NA,abkoppeln,von,ø,von,Ich kopple den ersten Waggon (von dem zweiten Waggon) ab.,Ich kopple den zweiten Waggon (vom ersten Waggon) ab.
+Split,Symmetric,NA,abkuppeln,von,ø,von,Ich kupple den ersten Waggon (von dem zweiten Waggon) ab.,Ich kupple den zweiten Waggon (vom ersten Waggon) ab.
 Split,Composite (part→whole),Surface,arbeiten,von,frei-,ø,Ich arbeite die Papiere von meinem Schreibtisch.,Ich arbeite den Schreibtisch frei.
 Join,Intertwined (whole→part),Interior,backen,mit,ver-,in,Er backt einen Kuchen (mit medizinischem Cannabis).,Er verbackt das medizinische Cannabis (in einem Kuchen).
 Join,Intertwined (whole→part),Interior,backen,mit,ein-,in,Ich backe einen Kuchen (mit Rosinen).,Ich backe die Rosinen (in den Kuchen) ein.
@@ -13,6 +15,7 @@ Join,Composite (part→whole),Surface,bauen,auf,über-,mit,Die Baufirma baut Hä
 Join,Composite (part→whole),Interior,bauen,in,ver-,mit,Sie haben ein Hochhaus (in die Aussicht) gebaut.,Sie haben die Aussicht (mit einem Hochhaus) verbaut.
 Join,Intertwined (whole→part),Interior,bauen,mit,ver-,in,Ich baue ein Haus (mit Steinen).,Ich verbaue die Steine (in dem Haus).
 Join,Intertwined (whole→part),Interior,bauen,mit,ein-,in,Ich baue ein Fahrrad (mit einem Motor).,Ich baue einen Motor (in das Fahrrad) ein.
+Join,Intertwined (whole→part),Interior,bauen,mit,hinein-,in,Ich baue ein Fahrrad (mit einem Motor).,Ich baue einen Motor (in das Fahrrad) hinein.
 Join,Symmetric,NA,bekanntmachen,mit,ø,mit,Ich mache Anna mit Ben bekannt.,Ich mache Ben mit Anna bekannt.
 Split,Composite (part→whole),Interior,bestellen,aus,leer-,ø,Die Menschen bestellen Geschenke (aus dem Lager).,Die Menschen haben uns das Lager leerbestellt.
 Join,Composite (part→whole),Surface,binden,um,ver-,mit,Ich binde einen Verband (um den Arm).,Ich verbinde den Arm (mit einem Verband).
@@ -26,27 +29,35 @@ Split,Composite (part→whole),Surface,blasen,von,frei-,ø,Der Wind bläst den S
 Join,Zero,Interior,bohren,ø,ø,in,Ich bohre das Brett.,Ich bohre ein Loch (in das Brett).
 Join,Intertwined (whole→part),Interior,bohren,ø,ein-,in,Ich bohre das Brett.,Ich bohre ein Loch (in das Brett) ein.
 Split,Intertwined (whole→part),Interior,bohren,ø,heraus-,aus,Ich bohre das Gestein.,Ich bohre eine Probe (aus dem Gestein) heraus.
+Join,Intertwined (whole→part),Interior,bohren,ø,hinein-,in,Ich bohre das Brett.,Ich bohre ein Loch (in das Brett) hinein.
 Join,Zero,Interior,brechen,ø,ø,in,Ich breche den Felsen.,Ich breche einen Durchgang (in den Felsen).
 Split,Zero,Interior,brechen,ø,ø,aus,Ich breche die Mauer.,Ich breche die Steine aus der Mauer.
 Split,Intertwined (whole→part),Surface,brechen,ø,ab-,von,Ich breche den Ast.,Ich breche einen kleineren Zweig (vom Ast) ab.
 Split,Transformed,NA,brechen,von,ø,in,Ich breche ein Stück von der Schokolade.,Ich breche die Schokolade (in Stücke).
+Split,Intertwined (whole→part),Surface,brechen,ø,herunter-,von,Ich breche den Ast.,Ich breche einen kleineren Zweig (vom Ast) herunter.
 Join,Intertwined (whole→part),Interior,bügeln,ø,fest-,in,Ich bügle ein Hemd.,Ich bügle die Falten (in dem Hemd) fest.
 Join,Intertwined (whole→part),Interior,bügeln,ø,ein-,in,Ich bügele die Hose.,Man muss die Falten (in die Hose) einbügeln.
 Join,Zero,Interior,bügeln,ø,ø,in,Die Mütter bügeln die Jeans.,Die Mütter bügeln Bügelfalten (in die Jeans).
 Split,Intertwined (whole→part),Interior,bügeln,ø,aus-,aus,Ich bügle das Hemd.,Ich bügle die Falten (aus dem Hemd) aus.
 Split,Zero,Interior,bügeln,ø,ø,aus,Ich bügle das Hemd.,Ich bügle die Falten aus dem Hemd.
+Join,Intertwined (whole→part),Interior,bügeln,ø,hinein-,in,Ich bügele die Hose.,Man muss die Falten (in die Hose) hineinbügeln.
 Split,Composite (part→whole),Interior,bürsten,aus,aus-,ø,Ich bürste den Staub aus dem Mantel.,Ich bürste den Mantel aus.
 Split,Composite (part→whole),Surface,bürsten,von,ab-,ø,Ich bürste den Staub von dem Rock.,Ich bürste den Rock ab.
 Split,Intertwined (whole→part),Interior,bürsten,ø,aus-,aus,Ich bürste den Mantel.,Ich bürste einen Fleck (aus dem Mantel) aus.
 Split,Intertwined (whole→part),Surface,bürsten,ø,weg-,von,Ich bürste den Mantel.,Ich bürste den Staub (vom Mantel) weg.
 Split,Zero,Interior,bürsten,ø,ø,aus,Ich bürste meine Haare.,Ich bürste die Blätter aus meinen Haaren.
 Split,Zero,Surface,bürsten,ø,ø,von,Ich bürste den Mantel.,Ich bürste den Staub vom Mantel.
+Split,Intertwined (whole→part),Interior,bürsten,ø,heraus-,aus,Ich bürste den Mantel.,Ich bürste einen Fleck (aus dem Mantel) heraus.
+Split,Intertwined (whole→part),Surface,bürsten,ø,herunter-,von,Ich bürste den Mantel.,Ich bürste den Staub (vom Mantel) herunter.
 Join,Transformed,NA,drehen,aus,ø,zu,Ich drehe eine Vase (aus Ton).,Ich drehe Ton (zu einer Vase).
 Join,Composite (part→whole),Surface,drucken,auf,voll-,mit,Der Drucker druckt Text (auf das Blatt).,Der Drucker druckt das Blatt (mit Text) voll.
 Join,Composite (part→whole),Surface,drucken,auf,be-,mit,Ich drucke ein Muster (auf den Stoff).,Ich bedrucke den Stoff (mit einem Muster).
 Join,Composite (part→whole),Surface,drucken,auf,über-,mit,Die Druckerei druckt neue Zahlen (auf die Briefmarken).,Die Druckerei überdruckt die Briefmarken (mit neuen Zahlen).
 Join,Composite (part→whole),Surface,drucken,ø,ø,auf,Die Druckerei druckt ein Flugblatt.,Die Druckerei druckt Bilder (auf das Flugblatt).
 Join,Composite (part→whole),Surface,drücken,auf,zu-,mit,Ich habe meinen Finger auf die Wunde gedrückt.,Ich habe die Wunde (mit meinem Finger) zugedrückt.
+Split,Symmetric,NA,entflechten,von,ø,von,Ich entflechte das rote Band von dem blauen Band.,Ich entflechte das blaue Band von dem roten Band.
+Split,Symmetric,NA,entkoppeln,von,ø,von,Ich kopple die erste Anlage (von der zweiten Anlage) ab.,Ich entkopple die zweite Anlage (von der ersten Anlage).
+Split,Symmetric,NA,entkuppeln,von,ø,von,Ich kupple den ersten Waggon (von dem zweiten Waggon) ab.,Ich entkupple den zweiten Waggon (vom ersten Waggon).
 Split,Composite (part→whole),Surface,erben,von,be-,ø,Ich erbe die Uhr (von meinem Vater).,Ich beerbe meinen Vater.
 Split,Composite (part→whole),Surface,ernten,von,ab-,ø,Ich ernte die Äpfel (vom Baum).,Ich ernte den Baum ab.
 Split,Composite (part→whole),Surface,essen,von,leer-,ø,Ich esse die Kartoffel (von dem Teller).,Ich esse den Teller leer.
@@ -70,7 +81,7 @@ Join,Composite (part→whole),Surface,flechten,an,ver-,mit,Ich flechte das rote 
 Join,Transformed,NA,flechten,aus,ø,zu,Ich flechte einen Kranz (aus Weidenruten).,Ich flechte Weidenruten (zu einem Kranz).
 Join,Intertwined (whole→part),Interior,flechten,mit,ein-,in,Ich flechte einen Korb (mit Weidenruten).,Ich flechte Weidenruten (in den Korb) ein.
 Join,Zero,Interior,flechten,ø,ø,in,Sie flochten Monikas Haar.,Sie flochten Heideröslein (in Monikas Haar).
-Split,Symmetric,NA,entflechten,von,ø,von,Ich entflechte das rote Band von dem blauen Band.,Ich entflechte das blaue Band von dem roten Band.
+Join,Intertwined (whole→part),Interior,flechten,mit,hinein-,in,Ich flechte einen Korb (mit Weidenruten).,Ich flechte Weidenruten (in den Korb) hinein.
 Join,Transformed,NA,formen,aus,ø,zu,Ich forme eine Schale (aus Ton).,Ich forme Ton (zu einer Schale).
 Join,Transformed,NA,formen,aus,ver-,zu,Ich forme eine Schale (aus Ton).,Ich verforme den Ton (zu einer Schale).
 Join,Intertwined (whole→part),Interior,fräsen,ø,ein-,in,Ich fräse das Brett.,Ich fräse eine Nut (in das Brett) ein.
@@ -80,6 +91,8 @@ Split,Transformed,NA,fräsen,aus,ø,zu,Ich fräse Zahnräder (aus der Metallplat
 Split,Intertwined (whole→part),Interior,fräsen,ø,heraus-,aus,Ich fräse die Metallplatte.,Ich fräse ein Zahnrad (aus der Metallplatte) heraus.
 Split,Intertwined (whole→part),Surface,fräsen,ø,ab-,von,Ich fräse das Werkstück.,Ich fräse eine Schicht Metall (vom Werkstück) ab.
 Split,Intertwined (whole→part),Surface,fräsen,ø,weg-,von,Ich fräse das Werkstück.,Ich fräse den Überstand (vom Werkstück) weg.
+Join,Intertwined (whole→part),Interior,fräsen,ø,hinein-,in,Ich fräse das Brett.,Ich fräse eine Nut (in das Brett) hinein.
+Split,Intertwined (whole→part),Surface,fräsen,ø,herunter-,von,Ich fräse das Werkstück.,Ich fräse eine Schicht Metall (vom Werkstück) herunter.
 Split,Composite (part→whole),Interior,fressen,aus,leer-,ø,Der Hund frisst das Futter (aus dem Napf).,Der Hund frisst den Napf leer.
 Split,Composite (part→whole),Surface,fressen,von,ab-,ø,Die Ziegen fressen das Gras (von der Wiese).,Die Ziegen fressen die Wiese ab.
 Join,Composite (part→whole),Interior,füllen,in,voll-,mit,Ich fülle Wasser in den Eimer.,Ich fülle den Eimer (mit Wasser) voll.
@@ -91,6 +104,7 @@ Join,Composite (part→whole),Interior,füllen,in,auf-,mit,Ich fülle Wasser in 
 Join,Composite (part→whole),Interior,füllen,in,ab-,mit,Ich fülle die Milch in die Flaschen.,Ich fülle die Flaschen (mit der Milch) ab.
 Join,Intertwined (whole→part),Interior,füllen,mit,ein-,in,Er hat die Flasche (mit Schnaps) gefüllt.,Er hat den Schnaps (in die Flasche) eingefüllt.
 Join,Zero,Interior,füllen,in,ø,mit,Ich fülle Wasser in den Eimer.,Ich fülle den Eimer (mit Wasser).
+Join,Intertwined (whole→part),Interior,füllen,mit,hinein-,in,Er hat die Flasche (mit Schnaps) gefüllt.,Er hat den Schnaps (in die Flasche) hineingefüllt.
 Join,Intertwined (whole→part),Surface,füttern,mit,ver-,an,Der Bauer füttert die Kühe (mit Heu).,Der Bauer verfüttert Heu (an die Kühe).
 Join,Intertwined (whole→part),Interior,füttern,in,ø,mit,Er füttert Daten in den Computer.,Er füttert den Computer (mit Daten).
 Join,Composite (part→whole),Surface,gießen,auf,be-,mit,Ich gieße Wasser auf die Blumen.,Ich begieße die Blumen (mit Wasser).
@@ -103,8 +117,10 @@ Join,Zero,Surface,gießen,auf,ø,mit,Ich gieße Wasser auf das Beet.,Ich gieße 
 Join,Symmetric,NA,gleichsetzen,mit,ø,mit,Ich setze Freiheit mit Unabhängigkeit gleich.,Ich setze Unabhängigkeit mit Freiheit gleich.
 Join,Intertwined (whole→part),Interior,graben,ø,be-,in,Ich grabe ein Grab.,Ich begrabe meinen Hund (in dem Grab).
 Split,Intertwined (whole→part),Interior,graben,ø,aus-,aus,Ich grabe ein Grab.,Ich grabe den Leichnam (aus dem Grab) aus.
+Split,Intertwined (whole→part),Interior,graben,ø,heraus-,aus,Ich grabe ein Grab.,Ich grabe den Leichnam (aus dem Grab) heraus.
 Join,Intertwined (whole→part),Interior,gravieren,ø,ø,in,Ich graviere das Medaillon.,Ich graviere ein Monogramm (in das Medaillon).
 Join,Intertwined (whole→part),Interior,gravieren,ø,ein-,in,Ich graviere das Medaillon.,Ich graviere ein Monogramm (in das Medaillon) ein.
+Join,Intertwined (whole→part),Interior,gravieren,ø,hinein-,in,Ich graviere das Medaillon.,Ich graviere ein Monogramm (in das Medaillon) hinein.
 Split,Transformed,NA,hacken,aus,ø,zu,Er hackt Brennholz (aus seinen Möbeln).,Er hackt seine Möbel (zu Brennholz).
 Split,Transformed,NA,hacken,aus,zer-,zu,Ich hacke Stücke aus dem Eisblock.,Ich zerhacke den Eisblock (zu kleinen Stücken).
 Split,Transformed,NA,hacken,von,ø,in,Ich hacke ein Stück vom Holz.,Ich hacke das Holz (in Stücke).
@@ -158,6 +174,7 @@ Split,Composite (part→whole),Surface,knabbern,von,ab-,ø,Er knabbert das Fleis
 Join,Transformed,NA,kneten,aus,ø,zu,Ich knete einen Teig (aus Mehl und Wasser).,Ich knete Mehl und Wasser (zu einem Teig).
 Join,Transformed,NA,kneten,aus,ver-,zu,Ich knete einen Teig (aus Mehl und Wasser).,Ich verknete Mehl und Wasser (zu einem Teig).
 Join,Intertwined (whole→part),Interior,kneten,ø,ein-,in,Ich knete den Teig.,Ich knete die Rosinen (in den Teig) ein.
+Join,Intertwined (whole→part),Interior,kneten,ø,hinein-,in,Ich knete den Teig.,Ich knete die Rosinen (in den Teig) hinein.
 Join,Composite (part→whole),Surface,knoten,an,ver-,mit,Ich knote das rote Seil an das blaue Seil.,Ich verknote das blaue Seil mit dem roten Seil.
 Join,Transformed,NA,knoten,aus,ø,zu,Ich knote ein Netz (aus Seilen).,Ich knote die Seile zu einem Netz.
 Join,Composite (part→whole),Surface,knüpfen,an,ver-,mit,Ich knüpfe das Konto an die App.,Ich verknüpfe die App mit dem Konto.
@@ -167,8 +184,6 @@ Join,Transformed,NA,kochen,aus,ø,zu,Ich koche Marmelade (aus Erdbeeren).,Ich ko
 Join,Transformed,NA,kochen,aus,ver-,zu,Ich koche Marmelade (aus Erdbeeren).,Ich verkoche die Erdbeeren (zu Marmelade).
 Join,Symmetric,NA,kombinieren,mit,ø,mit,Ich kombiniere die Bluse mit dem Rock.,Ich kombiniere den Rock mit der Bluse.
 Join,Symmetric,NA,koppeln,mit,ø,mit,Ich kopple den ersten Computer mit dem zweiten Computer.,Ich kopple den zweiten Computer mit dem ersten Computer.
-Split,Symmetric,NA,abkoppeln,von,ø,von,Ich kopple den ersten Waggon (von dem zweiten Waggon) ab.,Ich kopple den zweiten Waggon (vom ersten Waggon) ab.
-Split,Symmetric,NA,entkoppeln,von,ø,von,Ich kopple die erste Anlage (von der zweiten Anlage) ab.,Ich entkopple die zweite Anlage (von der ersten Anlage).
 Split,Composite (part→whole),Interior,kratzen,aus,aus-,ø,Ich kratze die Teigreste aus der Schüssel.,Ich kratze die Schüssel aus.
 Split,Composite (part→whole),Interior,kratzen,aus,leer-,ø,Die Gäste kratzen die Reste aus dem Topf.,Die Gäste haben den Topf leergekratzt.
 Split,Composite (part→whole),Surface,kratzen,von,ab-,ø,Ich kratze den Schmutz von den Schuhen.,Ich kratze die Schuhe ab.
@@ -176,8 +191,6 @@ Split,Composite (part→whole),Surface,kratzen,von,frei-,ø,Ich kratze das Eis v
 Join,Composite (part→whole),Surface,kritzeln,auf,voll-,mit,Ich kritzele meinen Namen (auf das Blatt).,Ich kritzele das Blatt (mit meinem Namen) voll.
 Join,Composite (part→whole),Surface,kritzeln,auf,be-,mit,Das Kind kritzelt Herzen (auf das Heft).,Das Kind bekritzelt das Heft (mit Herzen).
 Join,Composite (part→whole),Surface,kuppeln,an,ver-,mit,Ich kupple Anna an Ben.,Ich verkupple Ben (mit Anna).
-Split,Symmetric,NA,abkuppeln,von,ø,von,Ich kupple den ersten Waggon (von dem zweiten Waggon) ab.,Ich kupple den zweiten Waggon (vom ersten Waggon) ab.
-Split,Symmetric,NA,entkuppeln,von,ø,von,Ich kupple den ersten Waggon (von dem zweiten Waggon) ab.,Ich entkupple den zweiten Waggon (vom ersten Waggon).
 Join,Composite (part→whole),Surface,laden,auf,voll-,mit,Ich lade Heu (auf den Wagen).,Ich lade den Wagen voll (mit Heu).
 Join,Composite (part→whole),Surface,laden,auf,be-,mit,Die Arbeiter laden Kisten (auf den Lastwagen).,Die Arbeiter beladen den Lastwagen (mit Kisten).
 Join,Composite (part→whole),Interior,laden,in,über-,mit,Ich lade zu viel Gepäck (in das Auto).,Ich überlade das Auto (mit Gepäck).
@@ -218,6 +231,7 @@ Join,Composite (part→whole),Surface,malen,über,über-,mit,Ich male dicke Stri
 Join,Composite (part→whole),Surface,malen,ø,ø,auf,Ich male ein Schild.,Ich male einen Pfeil (auf das Schild).
 Join,Composite (part→whole),Interior,malen,in,aus-,mit,Ich male Fresken (in den Saal).,Ich male den Saal (mit Fresken) aus.
 Join,Intertwined (whole→part),Interior,massieren,mit,ein-,in,Ich habe den Muskel (mit einer Salbe) massiert.,Ich habe die Salbe (in den Muskel) einmassiert.
+Join,Intertwined (whole→part),Interior,massieren,mit,hinein-,in,Ich habe den Muskel (mit einer Salbe) massiert.,Ich habe die Salbe (in den Muskel) hineingemassiert.
 Join,Composite (part→whole),Interior,mauern,in,ver-,mit,Die Arbeiter mauern Ziegel (in die Türöffnung).,Die Arbeiter vermauern die Türöffnung (mit Ziegeln).
 Join,Composite (part→whole),Interior,mauern,in,zu-,mit,Er mauert Ziegelsteine (in das Fensterloch).,Er mauert das Fenster (mit Steinen) zu.
 Join,Composite (part→whole),Interior,mauern,in,aus-,mit,Ich mauere Ziegel (in den Brunnen).,Ich mauere den Brunnen (mit Ziegeln) aus.
@@ -265,6 +279,7 @@ Split,Composite (part→whole),Interior,pressen,aus,aus-,ø,Ich presse den Saft 
 Split,Transformed,NA,pressen,aus,ø,zu,Ich presse Saft (aus den Trauben).,Ich presse die Trauben zu Saft.
 Split,Intertwined (whole→part),Interior,pressen,ø,aus-,aus,Ich presse die Zitrone.,Ich presse den Saft (aus der Zitrone) aus.
 Split,Zero,Interior,pressen,ø,ø,aus,Ich presse die Zitrone.,Ich presse den Saft (aus der Zitrone).
+Split,Intertwined (whole→part),Interior,pressen,ø,heraus-,aus,Ich presse die Zitrone.,Ich presse den Saft (aus der Zitrone) heraus.
 Join,Composite (part→whole),Interior,pumpen,in,voll-,mit,Ich pumpe Luft (in den Reifen).,Ich pumpe den Reifen voll (mit Luft).
 Split,Composite (part→whole),Interior,pumpen,aus,aus-,ø,Ich pumpe das Wasser (aus dem Keller).,Ich pumpe den Keller aus.
 Split,Composite (part→whole),Interior,pumpen,aus,leer-,ø,Die Feuerwehr pumpt das Wasser (aus dem Keller).,Die Feuerwehr pumpt den Keller leer.
@@ -277,6 +292,7 @@ Split,Composite (part→whole),Interior,quetschen,aus,aus-,ø,Ich quetsche den S
 Split,Transformed,NA,quetschen,aus,zer-,zu,Die Mühle quetscht das Öl aus den Sesamkörnern.,Die Mühle zerquetscht die Sesamkörner zu Öl.
 Split,Intertwined (whole→part),Interior,quetschen,ø,aus-,aus,Ich quetsche die Beeren.,Ich quetsche den Saft (aus den Beeren) aus.
 Split,Zero,Interior,quetschen,ø,ø,aus,Ich quetsche die Orange.,Ich quetsche den Saft aus der Orange.
+Split,Intertwined (whole→part),Interior,quetschen,ø,heraus-,aus,Ich quetsche die Beeren.,Ich quetsche den Saft (aus den Beeren) heraus.
 Join,Composite (part→whole),Interior,räumen,in,voll-,mit,Ich räume Bücher in den Schrank.,Ich räume den Schrank (mit Büchern) voll.
 Split,Composite (part→whole),Interior,räumen,aus,aus-,ø,Ich räume die Bücher aus dem Schrank.,Ich räume den Schrank aus.
 Split,Composite (part→whole),Interior,räumen,aus,leer-,ø,Ich räume die Bücher aus dem Regal.,Ich räume das Regal leer.
@@ -292,13 +308,16 @@ Join,Composite (part→whole),Interior,reiben,in,ein-,mit,Ich reibe die Salbe in
 Join,Intertwined (whole→part),Interior,reiben,ø,ein-,in,Ich reibe mir die Haut.,Ich reibe die Creme (in die Haut) ein.
 Split,Intertwined (whole→part),Surface,reiben,ø,ab-,von,Ich reibe die Zitrone.,Ich reibe die Schale (von der Zitrone) ab.
 Split,Intertwined (whole→part),Interior,reiben,ø,ø,aus,Ich reibe mir die Augen.,Ich reibe mir den Schlaf aus den Augen.
+Join,Intertwined (whole→part),Interior,reiben,ø,hinein-,in,Ich reibe mir die Haut.,Ich reibe die Creme (in die Haut) hinein.
 Split,Transformed,NA,reißen,aus,zer-,zu,Ich reiße Streifen (aus dem Papier).,Ich zerreiße das Papier (zu Streifen).
 Split,Transformed,NA,reißen,von,ø,in,Ich reiße ein Stück vom Papier.,Ich reiße das Papier (in Stücke).
 Split,Intertwined (whole→part),Interior,reißen,ø,aus-,aus,Ich reiße das Papier.,Ich reiße ein Stück (aus dem Papier) aus.
 Split,Intertwined (whole→part),Surface,reißen,ø,weg-,von,Ich reiße das Papier.,Ich reiße ein Stück (vom Papier) weg.
+Split,Intertwined (whole→part),Interior,reißen,ø,heraus-,aus,Ich reiße das Papier.,Ich reiße ein Stück (aus dem Papier) heraus.
 Join,Transformed,NA,rollen,aus,ø,zu,Ich rolle eine Röhre (aus Papier).,Ich rolle Papier (zu einer Röhre).
 Join,Composite (part→whole),Interior,rühren,in,ver-,mit,Ich rühre den Honig (in den Joghurt).,Ich verrühre den Joghurt (mit dem Honig).
 Join,Intertwined (whole→part),Interior,rühren,ø,ein-,in,Ich rühre die Suppe.,Ich rühre Sahne (in die Suppe) ein.
+Join,Intertwined (whole→part),Interior,rühren,ø,hinein-,in,Ich rühre die Suppe.,Ich rühre Sahne (in die Suppe) hinein.
 Split,Zero,Surface,rupfen,ø,ø,von,Er rupft die Enten.,Er rupft die Federn (von den Enten).
 Join,Composite (part→whole),Surface,säen,auf,voll-,mit,Der Bauer sät Hafer (auf dem Feld).,Der Bauer hat das Feld (mit Hafer) vollgesät.
 Join,Composite (part→whole),Surface,säen,auf,be-,mit,Der Bauer sät Weizen (auf den Acker).,Der Bauer besät den Acker (mit Weizen).
@@ -309,6 +328,7 @@ Split,Transformed,NA,sägen,von,ø,in,Ich säge Stücke vom Stamm.,Ich säge den
 Split,Intertwined (whole→part),Interior,sägen,ø,aus-,aus,Ich säge das Brett.,Ich säge eine Figur (aus dem Brett) aus.
 Split,Intertwined (whole→part),Surface,sägen,ø,ab-,von,Ich habe einen Balken gesägt.,Ich habe ein Stück (vom Balken) abgesägt.
 Split,Intertwined (whole→part),Surface,sägen,ø,weg-,von,Ich säge das Brett.,Ich säge ein Stück (vom Brett) weg.
+Split,Intertwined (whole→part),Interior,sägen,ø,heraus-,aus,Ich säge das Brett.,Ich säge eine Figur (aus dem Brett) heraus.
 Split,Composite (part→whole),Interior,saufen,aus,leer-,ø,Der Hund säuft das Wasser (aus dem Napf).,Der Hund säuft den Napf leer.
 Split,Composite (part→whole),Interior,saugen,aus,aus-,ø,Ich sauge den Saft (aus der Orange).,Ich sauge die Orange aus.
 Split,Composite (part→whole),Interior,saugen,aus,leer-,ø,Das Kind saugt den Saft (aus der Orange).,Das Kind saugt die Orange leer.
@@ -321,6 +341,7 @@ Split,Intertwined (whole→part),Surface,schaben,ø,ab-,von,Ich schabe die Karto
 Split,Intertwined (whole→part),Surface,schaben,ø,weg-,von,Ich schabe den Topf.,Ich schabe angebrannte Reste (vom Topf) weg.
 Split,Intertwined (whole→part),Surface,schaben,ø,herunter-,von,Ich schabe das Kochfeld.,Ich schabe angebrannte Reste (vom Kochfeld) herunter.
 Split,Zero,Surface,schaben,ø,ø,von,Ich schabe die Möhre.,Ich schabe die Haut von der Möhre.
+Split,Intertwined (whole→part),Interior,schaben,ø,heraus-,aus,Ich schabe den Kürbis.,Ich schabe die Kerne (aus dem Kürbis) heraus.
 Split,Zero,Surface,schälen,ø,ø,von,Ich schäle den Apfel.,Ich schäle die Schale vom Apfel.
 Join,Composite (part→whole),Interior,schaufeln,in,voll-,mit,Ich schaufle Sand (in den Eimer).,Ich schaufle den Eimer (mit Sand) voll.
 Join,Composite (part→whole),Interior,schaufeln,in,zu-,mit,Ich habe die Kohle (in den Keller) geschaufelt.,Ich habe den Keller (mit Kohle) zugeschaufelt.
@@ -334,6 +355,7 @@ Split,Zero,Surface,scheuern,ø,ø,von,Ich scheuere die Dielen.,Ich scheuere den 
 Split,Composite (part→whole),Surface,schieben,von,frei-,ø,Ich schiebe den Schnee (vom Gehweg).,Ich schiebe den Gehweg frei.
 Split,Intertwined (whole→part),Interior,schleifen,ø,weg-,aus,Der Schreiner hat das Brett geschliffen.,Der Schreiner hat einen Kratzer (aus dem Brett) weggeschliffen.
 Split,Intertwined (whole→part),Surface,schleifen,ø,ab-,von,Ich schleife das Werkstück.,Ich schleife den Grat (vom Werkstück) ab.
+Split,Intertwined (whole→part),Surface,schleifen,ø,herunter-,von,Ich schleife das Werkstück.,Ich schleife den Grat (vom Werkstück) herunter.
 Join,Intertwined (whole→part),Interior,schließen,ø,ein-,in,Ich schließe den Safe.,Ich schließe den Schmuck (in den Safe) ein.
 Split,Composite (part→whole),Interior,schlürfen,aus,leer-,ø,Ich schlürfe den Tee (aus meiner Tasse).,Ich schlürfe die Tasse leer.
 Join,Composite (part→whole),Surface,schmeißen,auf,be-,mit,Das Kind schmeißt Schneebälle (auf den Zaun).,Das Kind beschmeißt den Zaun (mit Schneebällen).
@@ -356,6 +378,7 @@ Split,Intertwined (whole→part),Interior,schneiden,ø,aus-,aus,Ich schneide die
 Split,Intertwined (whole→part),Interior,schneiden,ø,weg-,aus,Ich habe den Film geschnitten.,Ich habe Szenen (aus dem Film) weggeschnitten.
 Split,Intertwined (whole→part),Interior,schneiden,ø,heraus-,aus,Ich schneide den Stoff.,Ich schneide ein Stück (aus dem Stoff) heraus.
 Split,Intertwined (whole→part),Surface,schneiden,ø,ab-,von,Ich schneide das Brot.,Ich schneide eine Scheibe (vom Brot) ab.
+Split,Intertwined (whole→part),Surface,schneiden,ø,herunter-,von,Ich schneide das Brot.,Ich schneide eine Scheibe (vom Brot) herunter.
 Join,Transformed,NA,schnitzen,aus,ø,zu,Ich schnitze eine Figur (aus Holz).,Ich schnitze Holz (zu einer Figur).
 Join,Composite (part→whole),Interior,schöpfen,in,voll-,mit,Ich schöpfe Wasser (in den Eimer).,Ich schöpfe den Eimer (mit Wasser) voll.
 Split,Composite (part→whole),Interior,schöpfen,aus,leer-,ø,Ich schöpfe das Wasser (aus dem Boot).,Ich schöpfe das Boot leer.
@@ -389,6 +412,7 @@ Split,Symmetric,NA,separieren,von,ø,von,Ich separiere die roten Bohnen (von den
 Join,Composite (part→whole),Surface,setzen,auf,durch-,mit,Ich setze meine Leute auf die wichtigen Stellen im Betrieb.,Ich durchsetze den Betrieb mit meinen Leuten.
 Split,Intertwined (whole→part),Interior,sieben,ø,aus-,aus,Ich siebe das Mehl.,Ich siebe die Klümpchen (aus dem Mehl) aus.
 Split,Intertwined (whole→part),Interior,sieben,ø,ø,aus,Ich siebe das Mehl.,Ich siebe die Klümpchen aus dem Mehl.
+Split,Intertwined (whole→part),Interior,sieben,ø,heraus-,aus,Ich siebe das Mehl.,Ich siebe die Klümpchen (aus dem Mehl) heraus.
 Split,Intertwined (whole→part),Interior,sortieren,ø,aus-,aus,Ich sortiere die Sammlung.,Ich sortiere beschädigte Bücher (aus der Sammlung) aus.
 Join,Composite (part→whole),Interior,spachteln,in,zu-,mit,Ich spachtle Kitt in die Fuge.,Ich spachtle die Fuge (mit Kitt) zu.
 Join,Composite (part→whole),Interior,spachteln,ø,ø,in,Ich spachtle die Fuge.,Ich spachtle Kitt in die Fuge.
@@ -411,6 +435,8 @@ Split,Composite (part→whole),Surface,spülen,von,frei-,ø,Das Wasser spült de
 Split,Intertwined (whole→part),Interior,spülen,ø,aus-,aus,Ich spüle die Flasche.,Ich spüle die Reste (aus der Flasche) aus.
 Split,Intertwined (whole→part),Surface,spülen,ø,ab-,von,Ich spüle die Teller.,Ich spüle Speisereste (von den Tellern) ab.
 Split,Zero,Surface,spülen,ø,ø,von,Ich spüle die Teller.,Ich spüle die Essensreste von den Tellern.
+Split,Intertwined (whole→part),Interior,spülen,ø,heraus-,aus,Ich spüle die Flasche.,Ich spüle die Reste (aus der Flasche) heraus.
+Split,Intertwined (whole→part),Surface,spülen,ø,herunter-,von,Ich spüle die Teller.,Ich spüle Speisereste (von den Tellern) herunter.
 Join,Composite (part→whole),Surface,stäuben,auf,be-,mit,Ich stäube Puderzucker auf den Kuchen.,Ich bestäube den Kuchen (mit Puderzucker).
 Join,Composite (part→whole),Surface,stäuben,auf,ein-,mit,Ich stäube Mehl auf den Teig.,Ich stäube den Teig (mit Mehl) ein.
 Join,Zero,Interior,stanzen,ø,ø,in,Ich stanze das Blech.,Ich stanze ein Wappen (in das Blech).
@@ -419,6 +445,7 @@ Join,Intertwined (whole→part),Interior,stanzen,ø,ein-,in,Ich stanze das Blech
 Split,Zero,Interior,stanzen,ø,ø,aus,Ich stanze das Blech.,Ich stanze eine Scheibe (aus dem Blech).
 Split,Intertwined (whole→part),Interior,stanzen,ø,aus-,aus,Ich stanze das Blech.,Ich stanze eine Scheibe (aus dem Blech) aus.
 Split,Transformed,NA,stanzen,aus,ø,zu,Ich stanze Scheiben (aus dem Blech).,Ich stanze das Blech (zu Scheiben).
+Split,Intertwined (whole→part),Interior,stanzen,ø,heraus-,aus,Ich stanze das Blech.,Ich stanze eine Scheibe (aus dem Blech) heraus.
 Split,Composite (part→whole),Surface,stauben,von,ab-,ø,Mit seinem Taschentuch staubte er von seinen Ärmeln die Spinnengewebe.,Er staubt seine Ärmel ab.
 Join,Composite (part→whole),Interior,stechen,in,er-,mit,Ich steche das Messer in den Mann.,Ich ersteche den Mann (mit dem Messer).
 Join,Composite (part→whole),Interior,stecken,in,voll-,mit,Die Kinder stecken Rosen in den Kranz.,Die Kinder haben den Kranz (mit Rosen) vollgesteckt.
@@ -432,6 +459,7 @@ Join,Composite (part→whole),Surface,stempeln,auf,über-,mit,Ich stemple einen 
 Join,Composite (part→whole),Surface,sticken,auf,be-,mit,Ich sticke Blumen (auf das Kissen).,Ich besticke das Kissen (mit Blumen).
 Join,Intertwined (whole→part),Interior,sticken,ø,ein-,in,Ich sticke das Tischtuch.,Ich sticke Blumen (in das Tischtuch) ein.
 Join,Intertwined (whole→part),Surface,sticken,ø,ø,auf,Ich sticke das Kissen.,Ich sticke Blumen (auf das Kissen).
+Join,Intertwined (whole→part),Interior,sticken,ø,hinein-,in,Ich sticke das Tischtuch.,Ich sticke Blumen (in das Tischtuch) hinein.
 Join,Composite (part→whole),Interior,stopfen,in,voll-,mit,Sie stopfen Federn in die Kissen.,Sie stopfen die Kissen voll (mit Federn).
 Join,Composite (part→whole),Interior,stopfen,in,ver-,mit,Ich stopfe einen Lappen in das Rohr.,Ich verstopfe das Rohr (mit einem Lappen).
 Join,Composite (part→whole),Interior,stopfen,in,zu-,mit,Ich stopfe einen Lappen in das Loch.,Ich stopfe das Loch (mit einem Lappen) zu.
@@ -479,10 +507,13 @@ Split,Intertwined (whole→part),Interior,waschen,ø,aus-,aus,Ich wasche das Hem
 Split,Intertwined (whole→part),Surface,waschen,ø,ab-,von,Ich wasche das Auto.,Ich wasche den Schmutz (vom Auto) ab.
 Split,Intertwined (whole→part),Surface,waschen,ø,weg-,von,Ich wasche das Auto.,Ich wasche den Schmutz (vom Auto) weg.
 Split,Zero,Interior,waschen,ø,ø,aus,Ich wasche meine Hose.,Ich wasche den Fleck aus meiner Hose.
+Split,Intertwined (whole→part),Interior,waschen,ø,heraus-,aus,Ich wasche das Hemd.,Ich wasche einen Fleck (aus dem Hemd) heraus.
+Split,Intertwined (whole→part),Surface,waschen,ø,herunter-,von,Ich wasche das Auto.,Ich wasche den Schmutz (vom Auto) herunter.
 Join,Composite (part→whole),Interior,weben,in,durch-,mit,Sie webt Goldfäden (in den Stoff).,Sie durchwebt den Stoff (mit Goldfäden).
 Join,Transformed,NA,weben,aus,ø,zu,Ich webe einen Teppich (aus Garn).,Ich webe Garn (zu einem Teppich).
 Join,Intertwined (whole→part),Interior,weben,mit,ein-,in,Ich webe den Teppich (mit Goldfäden).,Ich webe Goldfäden (in den Teppich) ein.
 Join,Intertwined (whole→part),Interior,weben,mit,ver-,in,Ich webe den Teppich (mit Goldfäden).,Ich verwebe Goldfäden (in den Teppich).
+Join,Intertwined (whole→part),Interior,weben,mit,hinein-,in,Ich webe den Teppich (mit Goldfäden).,Ich webe Goldfäden (in den Teppich) hinein.
 Exchange,Symmetric,NA,wechseln,gegen,aus-,gegen,Ich wechsle den roten Vorhang (gegen den blauen Vorhang).,Ich wechsle den blauen Vorhang (gegen den roten Vorhang) aus.
 Exchange,Symmetric,NA,wechseln,gegen,ø,gegen,Ich wechsle Dollar (gegen Rubel).,Ich wechsle Rubel (gegen Dollar).
 Exchange,Symmetric,NA,wechseln,gegen,ver-,mit,Er wechselt das Buch (gegen eine Zeitschrift).,Er verwechselt die Zeitschrift (mit dem Buch).
@@ -500,6 +531,7 @@ Split,Composite (part→whole),Surface,wischen,von,frei-,ø,Ich wische den Besch
 Split,Intertwined (whole→part),Surface,wischen,ø,ab-,von,Ich wische den Tisch.,Ich wische den Staub (vom Tisch) ab.
 Split,Intertwined (whole→part),Surface,wischen,ø,weg-,von,Ich wische den Boden.,Ich wische einen Fleck (vom Boden) weg.
 Split,Zero,Surface,wischen,ø,ø,von,Er wischte den Tisch.,Er wischte das Wasser vom Tisch.
+Split,Intertwined (whole→part),Surface,wischen,ø,herunter-,von,Ich wische den Tisch.,Ich wische das Wasser (vom Tisch) herunter.
 Split,Composite (part→whole),Interior,wringen,aus,aus-,ø,Ich wringe das Wasser aus dem Tuch.,Ich wringe das Tuch aus.
 Join,Composite (part→whole),Interior,zapfen,in,voll-,mit,Ich zapfe Bier (in ein Glas).,Ich zapfe das Glas (mit Bier) voll.
 Split,Composite (part→whole),Interior,zapfen,aus,leer-,ø,Ich zapfe Bier (aus dem Fass).,Ich zapfe das Fass leer.

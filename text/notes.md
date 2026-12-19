@@ -57,7 +57,9 @@ prints) -> leer/frei ???
 
 swarm alternation: introduced in [@levin1993: 53-55], new discussion in [@hole2026]
 
-Literature: [@brinkmann1997][@laffut1998][@kordoni2003][@dewell2004][@iwata2008][@beavers2017]
+Literature: [@brinkmann1997][@laffut1998][@kordoni2003]
+
+[@dewell2004][@iwata2008][@beavers2017]
 
 Kordoni: contact (gießen auf, füllen in)-removal (leeren aus, wischen von)-impingement
 
