@@ -25,3 +25,9 @@ pairDelim: "-"
 chapters: false
 linkReferences: true
 setLabelAttribute: true
+
+# pandoc-ling settings
+
+xrefSuffixSep: " "
+latexPackage: gb4e
+formatGloss: true

@@ -115,9 +115,9 @@ Join,Composite (part→whole),Interior,gießen,in,aus-,mit,Ich gieße flüssiges
 Join,Transformed,NA,gießen,aus,ø,zu,Ich gieße eine Glocke (aus Bronze).,Ich gieße Bronze (zu einer Glocke).
 Join,Zero,Surface,gießen,auf,ø,mit,Ich gieße Wasser auf das Beet.,Ich gieße das Beet (mit Wasser).
 Join,Symmetric,NA,gleichsetzen,mit,ø,mit,Ich setze Freiheit mit Unabhängigkeit gleich.,Ich setze Unabhängigkeit mit Freiheit gleich.
-Join,Intertwined (whole→part),Interior,graben,ø,be-,in,Ich grabe ein Grab.,Ich begrabe meinen Hund (in dem Grab).
+Join,Intertwined (whole→part),Interior,graben,ø,be-,in,Ich grabe eine Grube.,Ich begrabe meinen Hund (in der Grube).
 Split,Intertwined (whole→part),Interior,graben,ø,aus-,aus,Ich grabe ein Grab.,Ich grabe den Leichnam (aus dem Grab) aus.
-Split,Intertwined (whole→part),Interior,graben,ø,heraus-,aus,Ich grabe ein Grab.,Ich grabe den Leichnam (aus dem Grab) heraus.
+Split,Intertwined (whole→part),Interior,graben,ø,heraus-,aus,Ich grabe ein Loch.,Ich grabe den Leichnam (aus dem Loch) heraus.
 Join,Intertwined (whole→part),Interior,gravieren,ø,ø,in,Ich graviere das Medaillon.,Ich graviere ein Monogramm (in das Medaillon).
 Join,Intertwined (whole→part),Interior,gravieren,ø,ein-,in,Ich graviere das Medaillon.,Ich graviere ein Monogramm (in das Medaillon) ein.
 Join,Intertwined (whole→part),Interior,gravieren,ø,hinein-,in,Ich graviere das Medaillon.,Ich graviere ein Monogramm (in das Medaillon) hinein.
